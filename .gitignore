@@ -1,0 +1,14 @@
+# Never commit large binary matrices or raw scratch files
+*.bin
+*.so
+*.o
+*.c
+*.cpp
+*.cu
+*.py
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+scratch/
+raw_pdbs/

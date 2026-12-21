@@ -1,0 +1,328 @@
+{
+  "protocol": {
+    "engine": "AutoDock Vina (Python API, vina)",
+    "box_size_A": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "exhaustiveness": 16,
+    "seeds": [
+      42,
+      137,
+      2026
+    ],
+    "stage1_prescreen": "20-conformer rigid pre-screen (Stage 1)",
+    "ligand_prep": "Stage-2 Vina seed: RDKit ETKDGv3 (25 conformers, seed=42, useSmallRingTorsions=True, useMacrocycleTorsions=True) -> lowest-MMFF94 energy conformer (maxIters=200) -> Meeko PDBQT (standard neutral state)"
+  },
+  "receptors": {
+    "2VR8_SOD1_G85R_dimer": {
+      "file": "receptors/2VR8_SOD1_G85R_dimer.pdbqt",
+      "pdb_id": "2VR8",
+      "state": "STATIC_3D",
+      "center": [
+        -0.946,
+        0.283,
+        10.338
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "Human Cu,Zn SOD1 G85R ALS mutant homodimer (chains A+F)",
+      "retained_cofactors_or_ptms": "3x ZN per chain (ZN 1157, 1158, 1160; 0 Cu, reflecting the Cu-deficient G85R crystal) + oxidized S-hydroxycysteine CSO 111"
+    },
+    "2VR8_SOD1_G85R_monA": {
+      "file": "receptors/2VR8_SOD1_G85R_monA.pdbqt",
+      "pdb_id": "2VR8",
+      "state": "STATIC_3D",
+      "center": [
+        -0.946,
+        0.283,
+        10.338
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "2VR8 chain A monomer (for ddG_bridge)"
+    },
+    "2VR8_SOD1_G85R_monB": {
+      "file": "receptors/2VR8_SOD1_G85R_monB.pdbqt",
+      "pdb_id": "2VR8",
+      "state": "STATIC_3D",
+      "center": [
+        -0.946,
+        0.283,
+        10.338
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "2VR8 chain F monomer (for ddG_bridge)"
+    },
+    "4PO6_TYK2_4D_ANM_M6m": {
+      "file": "receptors/4PO6_TYK2_4D_ANM_M6m.pdbqt",
+      "pdb_id": "4PO6",
+      "state": "4D_ANM_M6-",
+      "center": [
+        65.773,
+        48.411,
+        12.984
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "TYK2 FERM-SH2 + IFNAR1 peptide (4D_ANM_M6- frame; single-chain TYK2 allosteric site)"
+    },
+    "4PO6_TYK2_STATIC3D": {
+      "file": "receptors/4PO6_TYK2_STATIC3D.pdbqt",
+      "pdb_id": "4PO6",
+      "state": "STATIC_3D",
+      "center": [
+        65.773,
+        48.411,
+        12.984
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "TYK2 FERM-SH2 + IFNAR1 peptide (static 3D ablation frame)"
+    },
+    "4PO6_TYK2_monA": {
+      "file": "receptors/4PO6_TYK2_monA.pdbqt",
+      "pdb_id": "4PO6",
+      "state": "4D_ANM_M6-",
+      "center": [
+        65.773,
+        48.411,
+        12.984
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "4PO6 TYK2 chain A alone (for ddG_bridge)"
+    },
+    "4PO6_TYK2_monB": {
+      "file": "receptors/4PO6_TYK2_monB.pdbqt",
+      "pdb_id": "4PO6",
+      "state": "4D_ANM_M6-",
+      "center": [
+        65.773,
+        48.411,
+        12.984
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "4PO6 IFNAR1 peptide alone (for ddG_bridge)"
+    },
+    "31UY_1433_ARHGEF2": {
+      "file": "receptors/31UY_1433_ARHGEF2.pdbqt",
+      "pdb_id": "31UY",
+      "state": "STATIC_3D",
+      "center": [
+        -22.318,
+        10.771,
+        6.265
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "14-3-3sigma + ARHGEF2 pSer887 composite phospho-seam",
+      "retained_cofactors_or_ptms": "4x CA ions + phosphoserine SEP 887"
+    },
+    "31UY_1433_ARHGEF2_monA": {
+      "file": "receptors/31UY_1433_ARHGEF2_monA.pdbqt",
+      "pdb_id": "31UY",
+      "state": "STATIC_3D",
+      "center": [
+        -22.318,
+        10.771,
+        6.265
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "31UY 14-3-3sigma chain alone"
+    },
+    "31UY_1433_ARHGEF2_monB": {
+      "file": "receptors/31UY_1433_ARHGEF2_monB.pdbqt",
+      "pdb_id": "31UY",
+      "state": "STATIC_3D",
+      "center": [
+        -22.318,
+        10.771,
+        6.265
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "31UY ARHGEF2 pSer887 peptide alone"
+    },
+    "6QHL_1433_RELA_4D": {
+      "file": "receptors/6QHL_1433_RELA_4D.pdbqt",
+      "pdb_id": "6QHL",
+      "state": "4D_ANM_M6+",
+      "center": [
+        13.756,
+        18.386,
+        1.363
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "14-3-3sigma + NF-kB p65 (RELA) 4D_ANM_M6+ frame"
+    },
+    "6QHL_1433_RELA_monA": {
+      "file": "receptors/6QHL_1433_RELA_monA.pdbqt",
+      "pdb_id": "6QHL",
+      "state": "4D_ANM_M6+",
+      "center": [
+        13.756,
+        18.386,
+        1.363
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "6QHL 14-3-3sigma chain alone"
+    },
+    "6QHL_1433_RELA_monB": {
+      "file": "receptors/6QHL_1433_RELA_monB.pdbqt",
+      "pdb_id": "6QHL",
+      "state": "4D_ANM_M6+",
+      "center": [
+        13.756,
+        18.386,
+        1.363
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "6QHL RELA peptide alone"
+    },
+    "6NPY_NLRP3_NEK7_4D": {
+      "file": "receptors/6NPY_NLRP3_NEK7_4D.pdbqt",
+      "pdb_id": "6NPY",
+      "state": "4D_ANM_M3-",
+      "center": [
+        100.799,
+        106.763,
+        95.992
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "NLRP3 + NEK7 4D_ANM_M3- structural wishlist target (Cys298)",
+      "retained_cofactors_or_ptms": "ADP 1101"
+    },
+    "2OR3_PARK7_DJ1": {
+      "file": "receptors/2OR3_PARK7_DJ1.pdbqt",
+      "pdb_id": "2OR3",
+      "state": "STATIC_3D",
+      "center": [
+        12.506,
+        -0.771,
+        24.719
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "PARK7/DJ-1 homodimer structural wishlist target (Leu166)"
+    },
+    "DECOY_1HSG_HIVPR": {
+      "file": "receptors/DECOY_1HSG_HIVPR.pdbqt",
+      "pdb_id": "1HSG",
+      "state": "DECOY",
+      "center": [
+        13.073,
+        22.467,
+        5.557
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "Off-target decoy: HIV-1 protease (MK1 active site)"
+    },
+    "DECOY_3LN1_COX2": {
+      "file": "receptors/DECOY_3LN1_COX2.pdbqt",
+      "pdb_id": "3LN1",
+      "state": "DECOY",
+      "center": [
+        30.989,
+        -22.284,
+        -16.507
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "Off-target decoy: COX-2 (celecoxib site)"
+    },
+    "DECOY_6LUD_EGFR": {
+      "file": "receptors/DECOY_6LUD_EGFR.pdbqt",
+      "pdb_id": "6LUD",
+      "state": "DECOY",
+      "center": [
+        -49.731,
+        -0.039,
+        -18.22
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "Off-target decoy: EGFR kinase (ATP site)"
+    },
+    "DECOY_3NXU_CYP3A4": {
+      "file": "receptors/DECOY_3NXU_CYP3A4.pdbqt",
+      "pdb_id": "3NXU",
+      "state": "DECOY",
+      "center": [
+        36.686,
+        -15.694,
+        29.691
+      ],
+      "size": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "description": "Off-target decoy: CYP3A4 + heme (ritonavir site)",
+      "retained_cofactors_or_ptms": "HEM (protoporphyrin IX containing Fe)"
+    }
+  }
+}

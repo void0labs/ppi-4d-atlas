@@ -1,0 +1,55 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+===========================================================================
+
+Copyright (c) 2026 Void0 Labs (https://github.com/void0labs)
+
+This repository — including all curated 3D+4D dynamic protein-protein interface
+(PPI) tables, verification receipts, kill logs, plain-English annotations, and
+interactive web viewers — is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International Public License (CC BY-NC 4.0).
+
+Full official legal text:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+SUMMARY (PLAIN ENGLISH)
+-----------------------
+You are FREE to:
+  * Share — copy and redistribute the material in any medium or format
+  * Adapt — remix, transform, and build upon the material for academic,
+    educational, personal, or non-profit wet-lab / bench research
+
+Under the following terms:
+  * Attribution — You must give appropriate credit, provide a link to the
+    license and repository (https://github.com/void0labs/ppi-4d-atlas), and
+    indicate if changes were made.
+  * NonCommercial — You may NOT use the material for commercial purposes.
+    For-profit companies, pharmaceutical firms, biotech vendors, or commercial
+    AI teams may NOT use, integrate, train commercial models on, or commercialize
+    these curated datasets without a separate commercial license.
+
+COMMERCIAL / INDUSTRIAL LICENSING
+---------------------------------
+For commercial licensing, sponsored research collaborations, or industrial
+access inquiries, please contact:
+  * GitHub: https://github.com/void0labs
+  * Support independent open science: https://buymeacoffee.com/void0labs
+
+UPSTREAM PUBLIC DATA & SOFTWARE ATTRIBUTION
+-------------------------------------------
+Underlying experimental structures, chemical libraries, and standard public
+verification tools remain subject to their respective upstream licenses:
+  * RCSB PDB experimental structures (CC0 1.0 Public Domain)
+  * AlphaFold DB / EMBL-EBI reference predictions (CC BY 4.0)
+  * ChEMBL curated bioactivity & clinical-phase annotations (CC BY-SA 3.0 —
+    upstream ChEMBL data remains under CC BY-SA 3.0 and is not re-licensed
+    under CC BY-NC 4.0)
+  * e-Drug3D FDA-approved 3D drug dataset (CNRS/IPMC) & COCONUT Natural Products (CC0)
+  * Standard public verification tools: RDKit (BSD-3-Clause) & AutoDock Vina (Apache-2.0)
+
+NO WARRANTY & NON-CLINICAL DISCLAIMER
+-------------------------------------
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. ALL FINDINGS ARE STRICTLY EXPLORATORY IN-SILICO RESEARCH HYPOTHESES
+FOR EXPERIMENTAL WET-LAB VERIFICATION ONLY — NOT MEDICAL ADVICE, CLINICAL
+GUIDANCE, OR PROVEN THERAPEUTIC CLAIMS.
+

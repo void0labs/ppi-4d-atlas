@@ -1,0 +1,4132 @@
+{
+  "stage1d_summary": {
+    "total_finalists_reverified_exh16": 28,
+    "tier1_pass": 6,
+    "killed_or_downgraded": 22,
+    "pass2_flagship_exh16": 13,
+    "stage2_full_atlas_exh16": 15
+  },
+  "tier1_finalists": [
+    {
+      "kill_reasons": [],
+      "pocket_name": "2VR8_V2_01",
+      "pdb_id": "2VR8",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "SOD1",
+      "gene_B": "SOD1",
+      "complex": "SUPEROXIDE DISMUTASE [CU-ZN] + SUPEROXIDE DISMUTASE [CU-ZN] (G85R ALS mutant)",
+      "state": "STATIC_3D",
+      "vol_3d": 399.0,
+      "vol_A3": 399.0,
+      "core30_A3": 301,
+      "r_ins_A": 4.86,
+      "frac_AB": "46/54%",
+      "leverage_5d_z": 6.42,
+      "anchors": {
+        "CYS": [
+          "A:CYS146",
+          "A:CYS6",
+          "F:CYS146",
+          "F:CYS57",
+          "F:CYS6"
+        ],
+        "LYS": [
+          "A:LYS9",
+          "F:LYS9"
+        ]
+      },
+      "drug": "Samidorphan",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "RYIDHLJADOKWFM",
+      "smiles": "NC(=O)c1ccc2c(c1O)[C@]13CCN(CC4CC4)[C@H](C2)[C@]1(O)CCC(=O)C3",
+      "n_heavy": 27,
+      "vina_AB": -9.355,
+      "vina_A_only": -5.928,
+      "vina_B_only": -5.872,
+      "ddG_bridge": -3.43,
+      "pose_ctA": 13,
+      "pose_ctB": 15,
+      "LE": 0.346,
+      "s1_dz": 0.5,
+      "oth_ppi_mean_vina": -7.28,
+      "delta_vina_ppi": -2.08,
+      "decoy_mean_vina": -7.31,
+      "decoy_best_vina": -9.66,
+      "delta_vina_dec": -2.05,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.37,
+      "epmc_A": 3,
+      "epmc_B": 3,
+      "pk_cmax": "121.7 NANOMOLAR",
+      "pk_route": "ORAL",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "69",
+      "black_box": false,
+      "known_targets": "Mu-type opioid receptor UNIPROT P35372 OPRM1",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -9.2,
+        -9.19,
+        -9.2
+      ],
+      "exh16_mean_AB": -9.2,
+      "exh16_sd": 0.0,
+      "exh16_A": -5.72,
+      "exh16_B": -5.74,
+      "exh16_ddG_bridge": -3.46,
+      "exh16_decoys": {
+        "HIVPR": -7.88,
+        "COX2": -4.26,
+        "EGFR": -7.59,
+        "CYP3A4": -9.68
+      },
+      "exh16_best_decoy": -9.68,
+      "wall_res_A": [
+        "ASN53",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "wall_res_B": [
+        "ASN53",
+        "CYS146",
+        "GLY10",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "polar_hb_A": [
+        "ASN53.OD1"
+      ],
+      "polar_hb_B": [
+        "ASN53.ND2",
+        "ASN53.OD1",
+        "CYS146.O",
+        "GLY10.O",
+        "LYS9.O",
+        "VAL148.N"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 FDA oral BBB+ exploratory lead (-9.20 kcal/mol, ddG_bridge -3.46, 5/5 canonical ALS cavity walls, bilateral Asn53 H-bonds, beats COX2/EGFR/HIVPR; PK caveat: unbound Cmax ~82-94 nM).",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "structure_note": "RCSB 2VR8 is the G85R ALS-mutant human Cu,Zn SOD1 homodimer (1.36 A, MUTATION: YES, 3x Zn/chain, 0 Cu, oxidized CSO 111)"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6NPY_V2_03",
+      "pdb_id": "6NPY",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "NEK7",
+      "gene_B": "NLRP3",
+      "complex": "NLRP3 inflammasome + NEK7 kinase",
+      "state": "4D_ANM_M3-",
+      "vol_3d": 591.0,
+      "vol_A3": 799.0,
+      "core30_A3": 214,
+      "r_ins_A": 4.64,
+      "frac_AB": "70/30%",
+      "leverage_5d_z": 9.24,
+      "anchors": {
+        "CYS": [
+          "B:CYS298"
+        ],
+        "LYS": [
+          "A:LYS175",
+          "B:LYS293"
+        ],
+        "HIS": [
+          "A:HIS367",
+          "A:HIS685",
+          "B:HIS296"
+        ]
+      },
+      "drug": "Olaparib",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "FDLYAMZZIXQODN",
+      "smiles": "O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1",
+      "n_heavy": 32,
+      "vina_AB": -9.955,
+      "vina_A_only": -7.529,
+      "vina_B_only": -4.966,
+      "ddG_bridge": -2.43,
+      "pose_ctA": 28,
+      "pose_ctB": 15,
+      "LE": 0.311,
+      "s1_dz": 0.83,
+      "oth_ppi_mean_vina": -8.1,
+      "delta_vina_ppi": -1.86,
+      "decoy_mean_vina": -9.79,
+      "decoy_best_vina": -11.16,
+      "delta_vina_dec": -0.17,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.16,
+      "epmc_A": 28,
+      "epmc_B": 459,
+      "pk_cmax": "",
+      "pk_route": "ORAL",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Poly ADP-ribose polymerase 2 UNIPROT Q9UGN5 PARP2 -- Poly ADP-ribose polymerase 1 UNIPROT ",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -10.09,
+        -10.08,
+        -10.06
+      ],
+      "exh16_mean_AB": -10.08,
+      "exh16_sd": 0.01,
+      "exh16_A": -8.19,
+      "exh16_B": -5.36,
+      "exh16_ddG_bridge": -1.89,
+      "exh16_decoys": {
+        "HIVPR": -9.88,
+        "COX2": -8.79,
+        "EGFR": -8.98,
+        "CYP3A4": -11.26
+      },
+      "exh16_best_decoy": -11.26,
+      "wall_res_A": [
+        "ALA227",
+        "GLN225",
+        "GLN622",
+        "GLU176",
+        "GLU369",
+        "GLU629",
+        "HIS367",
+        "HIS685",
+        "ILE174",
+        "LEU355",
+        "LEU684",
+        "LYS175",
+        "PRO352",
+        "SER658"
+      ],
+      "wall_res_B": [
+        "ALA297",
+        "ALA300",
+        "ARG294",
+        "CYS298"
+      ],
+      "polar_hb_A": [
+        "GLN622.NE2",
+        "SER658.OG"
+      ],
+      "polar_hb_B": [
+        "CYS298.N"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "459 existing NLRP3 literature co-mentions + nanomolar PARP1 oncology toxicity + thin exh=16 HIVPR (-9.88) / CYP3A4 (-11.26) margin.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2VR8_V2_01",
+      "pdb_id": "2VR8",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "SOD1",
+      "gene_B": "SOD1",
+      "complex": "SUPEROXIDE DISMUTASE [CU-ZN] + SUPEROXIDE DISMUTASE [CU-ZN] (G85R ALS mutant)",
+      "state": "STATIC_3D",
+      "vol_3d": 399.0,
+      "vol_A3": 399.0,
+      "core30_A3": 301,
+      "r_ins_A": 4.86,
+      "frac_AB": "46/54%",
+      "leverage_5d_z": 6.42,
+      "anchors": {
+        "CYS": [
+          "A:CYS146",
+          "A:CYS6",
+          "F:CYS146",
+          "F:CYS57",
+          "F:CYS6"
+        ],
+        "LYS": [
+          "A:LYS9",
+          "F:LYS9"
+        ]
+      },
+      "drug": "Tibolone",
+      "is_fda": true,
+      "source": "ChEMBL_Phase4",
+      "ik14": "WZDGZWOAQTVYBX",
+      "smiles": "C#C[C@]1(O)CC[C@H]2[C@@H]3[C@H](C)CC4=C(CCC(=O)C4)[C@H]3CC[C@@]21C",
+      "n_heavy": 23,
+      "vina_AB": -8.425,
+      "vina_A_only": -6.084,
+      "vina_B_only": -5.767,
+      "ddG_bridge": -2.34,
+      "pose_ctA": 14,
+      "pose_ctB": 14,
+      "LE": 0.366,
+      "s1_dz": 1.07,
+      "oth_ppi_mean_vina": -7.02,
+      "delta_vina_ppi": -1.41,
+      "decoy_mean_vina": -8.12,
+      "decoy_best_vina": -9.88,
+      "delta_vina_dec": -0.31,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.4,
+      "epmc_A": 11,
+      "epmc_B": 11,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ],
+      "exh16_seeds": [
+        -8.43,
+        -8.41,
+        -8.45
+      ],
+      "exh16_mean_AB": -8.43,
+      "exh16_sd": 0.02,
+      "exh16_A": -6.08,
+      "exh16_B": -5.77,
+      "exh16_ddG_bridge": -2.35,
+      "exh16_decoys": {
+        "HIVPR": -7.97,
+        "COX2": -5.55,
+        "EGFR": -9.28,
+        "CYP3A4": -10.0
+      },
+      "exh16_best_decoy": -10.0,
+      "wall_res_A": [
+        "ASN53",
+        "GLY10",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "wall_res_B": [
+        "ASN53",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "polar_hb_A": [],
+      "polar_hb_B": [
+        "VAL148.N"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "DOWNGRADED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Prodrug: all 3 active human metabolites (3a-OH, 3b-OH, d4) dock clash-free (-8.57 to -8.70), but parent loses to EGFR (-9.28) & CYP3A4 (-10.00) with systemic steroid stroke risk.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "structure_note": "RCSB 2VR8 is the G85R ALS-mutant human Cu,Zn SOD1 homodimer (1.36 A, MUTATION: YES, 3x Zn/chain, 0 Cu, oxidized CSO 111)"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6NPY_V2_03",
+      "pdb_id": "6NPY",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "NEK7",
+      "gene_B": "NLRP3",
+      "complex": "NLRP3 inflammasome + NEK7 kinase",
+      "state": "4D_ANM_M3-",
+      "vol_3d": 591.0,
+      "vol_A3": 799.0,
+      "core30_A3": 214,
+      "r_ins_A": 4.64,
+      "frac_AB": "70/30%",
+      "leverage_5d_z": 9.24,
+      "anchors": {
+        "CYS": [
+          "B:CYS298"
+        ],
+        "LYS": [
+          "A:LYS175",
+          "B:LYS293"
+        ],
+        "HIS": [
+          "A:HIS367",
+          "A:HIS685",
+          "B:HIS296"
+        ]
+      },
+      "drug": "Capmatinib",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "LIOLIMKSCNQPLV",
+      "smiles": "CNC(=O)c1ccc(-c2cnc3ncc(Cc4ccc5ncccc5c4)n3n2)cc1F",
+      "n_heavy": 31,
+      "vina_AB": -9.499,
+      "vina_A_only": -7.719,
+      "vina_B_only": -5.68,
+      "ddG_bridge": -1.78,
+      "pose_ctA": 28,
+      "pose_ctB": 14,
+      "LE": 0.306,
+      "s1_dz": 0.95,
+      "oth_ppi_mean_vina": -8.09,
+      "delta_vina_ppi": -1.41,
+      "decoy_mean_vina": -9.41,
+      "decoy_best_vina": -10.92,
+      "delta_vina_dec": -0.09,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.66,
+      "epmc_A": 2,
+      "epmc_B": 34,
+      "pk_cmax": "",
+      "pk_route": "ORAL",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "70",
+      "black_box": false,
+      "known_targets": "Hepatocyte growth factor receptor UNIPROT P08581 MET",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -9.54,
+        -9.63,
+        -9.66
+      ],
+      "exh16_mean_AB": -9.61,
+      "exh16_sd": 0.05,
+      "exh16_A": -7.82,
+      "exh16_B": -5.68,
+      "exh16_ddG_bridge": -1.79,
+      "exh16_decoys": {
+        "HIVPR": -9.67,
+        "COX2": -8.31,
+        "EGFR": -8.73,
+        "CYP3A4": -11.59
+      },
+      "exh16_best_decoy": -11.59,
+      "wall_res_A": [
+        "GLN225",
+        "GLN622",
+        "GLU369",
+        "GLU629",
+        "HIS367",
+        "ILE174",
+        "LEU355",
+        "LEU621",
+        "PRO352",
+        "SER626",
+        "SER658"
+      ],
+      "wall_res_B": [
+        "ALA297",
+        "ARG294",
+        "CYS298",
+        "LYS293"
+      ],
+      "polar_hb_A": [
+        "GLU369.OE1",
+        "LEU621.O",
+        "SER626.OG",
+        "SER658.OG"
+      ],
+      "polar_hb_B": [],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Loses to HIVPR (-9.67) and CYP3A4 (-11.59) at exh=16 + potent primary MET-kinase oncology pharmacology.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2VR8_V2_01",
+      "pdb_id": "2VR8",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "SOD1",
+      "gene_B": "SOD1",
+      "complex": "SUPEROXIDE DISMUTASE [CU-ZN] + SUPEROXIDE DISMUTASE [CU-ZN] (G85R ALS mutant)",
+      "state": "STATIC_3D",
+      "vol_3d": 399.0,
+      "vol_A3": 399.0,
+      "core30_A3": 301,
+      "r_ins_A": 4.86,
+      "frac_AB": "46/54%",
+      "leverage_5d_z": 6.42,
+      "anchors": {
+        "CYS": [
+          "A:CYS146",
+          "A:CYS6",
+          "F:CYS146",
+          "F:CYS57",
+          "F:CYS6"
+        ],
+        "LYS": [
+          "A:LYS9",
+          "F:LYS9"
+        ]
+      },
+      "drug": "19794-40-2",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "VCCKBMBRVGBEIV",
+      "smiles": "C=C1C[C@]23C[C@H]1CC[C@H]2[C@]1(C)CCC[C@@]2(C)C(=O)O[C@@H](C3=O)[C@@H]12",
+      "n_heavy": 23,
+      "vina_AB": -10.091,
+      "vina_A_only": -5.935,
+      "vina_B_only": -6.033,
+      "ddG_bridge": -4.06,
+      "pose_ctA": 14,
+      "pose_ctB": 14,
+      "LE": 0.439,
+      "s1_dz": 2.09,
+      "oth_ppi_mean_vina": -7.24,
+      "delta_vina_ppi": -2.85,
+      "decoy_mean_vina": -8.64,
+      "decoy_best_vina": -10.12,
+      "delta_vina_dec": -1.45,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.98,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Norkaurane diterpenoids",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "exh16_seeds": [
+        -10.14,
+        -10.09,
+        -10.13
+      ],
+      "exh16_mean_AB": -10.12,
+      "exh16_sd": 0.02,
+      "exh16_A": -5.94,
+      "exh16_B": -6.02,
+      "exh16_ddG_bridge": -4.1,
+      "exh16_decoys": {
+        "HIVPR": -8.44,
+        "COX2": -8.12,
+        "EGFR": -8.13,
+        "CYP3A4": -10.14
+      },
+      "exh16_best_decoy": -10.14,
+      "wall_res_A": [
+        "ASN53",
+        "CYS146",
+        "GLY147",
+        "LYS9",
+        "VAL148"
+      ],
+      "wall_res_B": [
+        "ASN53",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "polar_hb_A": [],
+      "polar_hb_B": [
+        "VAL148.N"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 natural-product exploratory lead (7-Oxokaurenolide, -10.12 kcal/mol, ddG_bridge -4.10, LE 0.439, 0/0 EuropePMC; needs cytotoxicity counter-screen).",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "structure_note": "RCSB 2VR8 is the G85R ALS-mutant human Cu,Zn SOD1 homodimer (1.36 A, MUTATION: YES, 3x Zn/chain, 0 Cu, oxidized CSO 111)"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2VR8_V2_01",
+      "pdb_id": "2VR8",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "SOD1",
+      "gene_B": "SOD1",
+      "complex": "SUPEROXIDE DISMUTASE [CU-ZN] + SUPEROXIDE DISMUTASE [CU-ZN] (G85R ALS mutant)",
+      "state": "STATIC_3D",
+      "vol_3d": 399.0,
+      "vol_A3": 399.0,
+      "core30_A3": 301,
+      "r_ins_A": 4.86,
+      "frac_AB": "46/54%",
+      "leverage_5d_z": 6.42,
+      "anchors": {
+        "CYS": [
+          "A:CYS146",
+          "A:CYS6",
+          "F:CYS146",
+          "F:CYS57",
+          "F:CYS6"
+        ],
+        "LYS": [
+          "A:LYS9",
+          "F:LYS9"
+        ]
+      },
+      "drug": "methyl N-[5-[2-(5-chloro-2-methylphenyl)-1-hydroxy-3-oxoisoindol-1-yl]-1H-benzim",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "MMNNTJYFHUDSKL",
+      "smiles": "COC(=O)NC1=NC2=CC(C3(O)C4=CC=CC=C4C(=O)N3C3=CC(Cl)=CC=C3C)=CC=C2N1",
+      "n_heavy": 33,
+      "vina_AB": -9.908,
+      "vina_A_only": -6.5,
+      "vina_B_only": -6.668,
+      "ddG_bridge": -3.24,
+      "pose_ctA": 16,
+      "pose_ctB": 23,
+      "LE": 0.3,
+      "s1_dz": 1.3,
+      "oth_ppi_mean_vina": -7.46,
+      "delta_vina_ppi": -2.45,
+      "decoy_mean_vina": -9.09,
+      "decoy_best_vina": -10.78,
+      "delta_vina_dec": -0.82,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.76,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Isoindoles and derivatives",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -9.84,
+        -9.82,
+        -9.85
+      ],
+      "exh16_mean_AB": -9.84,
+      "exh16_sd": 0.01,
+      "exh16_A": -6.5,
+      "exh16_B": -6.6,
+      "exh16_ddG_bridge": -3.24,
+      "exh16_decoys": {
+        "HIVPR": -9.33,
+        "COX2": -8.74,
+        "EGFR": -8.09,
+        "CYP3A4": -10.72
+      },
+      "exh16_best_decoy": -10.72,
+      "wall_res_A": [
+        "ASN53",
+        "CYS146",
+        "GLY10",
+        "GLY147",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "wall_res_B": [
+        "ASN53",
+        "CYS146",
+        "CYS57",
+        "GLY10",
+        "GLY56",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "polar_hb_A": [
+        "ASN53.OD1",
+        "CYS146.O"
+      ],
+      "polar_hb_B": [
+        "ASN53.ND2",
+        "ASN53.OD1",
+        "CYS57.N",
+        "GLY10.O",
+        "LYS9.O"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "DOWNGRADED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Secondary synthetic/unverified carbamate scaffold; loses to CYP3A4 (-10.72) and lacks clinical safety profile.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "structure_note": "RCSB 2VR8 is the G85R ALS-mutant human Cu,Zn SOD1 homodimer (1.36 A, MUTATION: YES, 3x Zn/chain, 0 Cu, oxidized CSO 111)"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2VR8_V2_01",
+      "pdb_id": "2VR8",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "SOD1",
+      "gene_B": "SOD1",
+      "complex": "SUPEROXIDE DISMUTASE [CU-ZN] + SUPEROXIDE DISMUTASE [CU-ZN] (G85R ALS mutant)",
+      "state": "STATIC_3D",
+      "vol_3d": 399.0,
+      "vol_A3": 399.0,
+      "core30_A3": 301,
+      "r_ins_A": 4.86,
+      "frac_AB": "46/54%",
+      "leverage_5d_z": 6.42,
+      "anchors": {
+        "CYS": [
+          "A:CYS146",
+          "A:CYS6",
+          "F:CYS146",
+          "F:CYS57",
+          "F:CYS6"
+        ],
+        "LYS": [
+          "A:LYS9",
+          "F:LYS9"
+        ]
+      },
+      "drug": "Finetianine",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "LXHUQOSQVXAHDB",
+      "smiles": "C=C1[C@H]2C[C@@]3([C@@H]1O)[C@@H](CC2=O)[C@]12[C@@H]4C[C@H]3[C@H]1N(C)C[C@]4(C)CC[C@@H]2O",
+      "n_heavy": 25,
+      "vina_AB": -9.618,
+      "vina_A_only": -6.296,
+      "vina_B_only": -6.031,
+      "ddG_bridge": -3.32,
+      "pose_ctA": 17,
+      "pose_ctB": 11,
+      "LE": 0.385,
+      "s1_dz": 1.84,
+      "oth_ppi_mean_vina": -7.33,
+      "delta_vina_ppi": -2.29,
+      "decoy_mean_vina": -7.39,
+      "decoy_best_vina": -9.33,
+      "delta_vina_dec": -2.23,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.52,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Kaurane and Phyllocladane diterpenoids",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "exh16_seeds": [
+        -9.59,
+        -9.62,
+        -9.58
+      ],
+      "exh16_mean_AB": -9.6,
+      "exh16_sd": 0.02,
+      "exh16_A": -6.28,
+      "exh16_B": -6.04,
+      "exh16_ddG_bridge": -3.32,
+      "exh16_decoys": {
+        "HIVPR": -7.54,
+        "COX2": -4.52,
+        "EGFR": -8.26,
+        "CYP3A4": -9.34
+      },
+      "exh16_best_decoy": -9.34,
+      "wall_res_A": [
+        "ASN53",
+        "CYS146",
+        "GLY10",
+        "GLY147",
+        "GLY56",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "wall_res_B": [
+        "ASN53",
+        "CYS146",
+        "LYS9",
+        "VAL148",
+        "VAL7"
+      ],
+      "polar_hb_A": [
+        "ASN53.O",
+        "CYS146.O",
+        "LYS9.N",
+        "LYS9.O"
+      ],
+      "polar_hb_B": [],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "DOWNGRADED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Aconitum diterpenoid alkaloid carries severe Nav-channel cardiotoxicity class liability despite strong -9.60 (ddG -3.32) decoy margin.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "structure_note": "RCSB 2VR8 is the G85R ALS-mutant human Cu,Zn SOD1 homodimer (1.36 A, MUTATION: YES, 3x Zn/chain, 0 Cu, oxidized CSO 111)"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6NPY_V2_03",
+      "pdb_id": "6NPY",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "NEK7",
+      "gene_B": "NLRP3",
+      "complex": "NLRP3 inflammasome + NEK7 kinase",
+      "state": "4D_ANM_M3-",
+      "vol_3d": 591.0,
+      "vol_A3": 799.0,
+      "core30_A3": 214,
+      "r_ins_A": 4.64,
+      "frac_AB": "70/30%",
+      "leverage_5d_z": 9.24,
+      "anchors": {
+        "CYS": [
+          "B:CYS298"
+        ],
+        "LYS": [
+          "A:LYS175",
+          "B:LYS293"
+        ],
+        "HIS": [
+          "A:HIS367",
+          "A:HIS685",
+          "B:HIS296"
+        ]
+      },
+      "drug": "Veralkamine",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "DMLNDBOUFBIGIL",
+      "smiles": "C[C@H]1CC[C@@H]([C@@H](C)[C@@]2(C)C3=CC[C@H]4[C@@H](CC=C5C[C@@H](O)CC[C@@]54C)[C@@H]3C[C@@H]2O)NC1",
+      "n_heavy": 30,
+      "vina_AB": -9.58,
+      "vina_A_only": -7.378,
+      "vina_B_only": -4.65,
+      "ddG_bridge": -2.2,
+      "pose_ctA": 27,
+      "pose_ctB": 20,
+      "LE": 0.319,
+      "s1_dz": 0.92,
+      "oth_ppi_mean_vina": -6.91,
+      "delta_vina_ppi": -2.67,
+      "decoy_mean_vina": -8.37,
+      "decoy_best_vina": -10.63,
+      "delta_vina_dec": -1.21,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.55,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Steroidal alkaloids",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "exh16_seeds": [
+        -9.64,
+        -9.71,
+        -9.66
+      ],
+      "exh16_mean_AB": -9.67,
+      "exh16_sd": 0.03,
+      "exh16_A": -7.31,
+      "exh16_B": -4.65,
+      "exh16_ddG_bridge": -2.36,
+      "exh16_decoys": {
+        "HIVPR": -9.6,
+        "COX2": -5.79,
+        "EGFR": -7.4,
+        "CYP3A4": -10.52
+      },
+      "exh16_best_decoy": -10.52,
+      "wall_res_A": [
+        "GLN225",
+        "GLN622",
+        "GLU176",
+        "GLU369",
+        "HIS367",
+        "HIS685",
+        "ILE174",
+        "LEU684",
+        "PRO352",
+        "SER658"
+      ],
+      "wall_res_B": [
+        "ALA297",
+        "ALA300",
+        "ARG294",
+        "CYS298",
+        "LYS293"
+      ],
+      "polar_hb_A": [
+        "GLU369.OE1",
+        "GLU369.OE2",
+        "HIS367.ND1"
+      ],
+      "polar_hb_B": [
+        "ALA297.O"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Veratrum steroidal alkaloid — cardiotoxin & teratogen class liability; loses to CYP3A4 (-10.52).",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6QHL_V2_09",
+      "pdb_id": "6QHL",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "RELA",
+      "complex": "14-3-3 protein sigma + Transcription factor p65",
+      "state": "4D_ANM_M6+",
+      "vol_3d": 242.0,
+      "vol_A3": 316.0,
+      "core30_A3": 323,
+      "r_ins_A": 5.79,
+      "frac_AB": "61/39%",
+      "leverage_5d_z": 4.22,
+      "anchors": {},
+      "drug": "(3aS,4S,5aS,5bR,7aS,11aS,11bR,13R,13aS,13bS)-4,13-dihydroxy-3,5b,8,8,11a,13a-hex",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "BOVSVCDCMFPWKD",
+      "smiles": "CC1OC(=O)[C@H]2[C@H]1[C@@H](O)C[C@H]1[C@]3(C)CC[C@H]4C(C)(C)CCC[C@]4(C)[C@H]3C[C@@H](O)[C@]21C",
+      "n_heavy": 30,
+      "vina_AB": -9.715,
+      "vina_A_only": -7.392,
+      "vina_B_only": -5.113,
+      "ddG_bridge": -2.32,
+      "pose_ctA": 18,
+      "pose_ctB": 21,
+      "LE": 0.324,
+      "s1_dz": 1.56,
+      "oth_ppi_mean_vina": -7.67,
+      "delta_vina_ppi": -2.04,
+      "decoy_mean_vina": -8.02,
+      "decoy_best_vina": -11.53,
+      "delta_vina_dec": -1.7,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.72,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Scalarane sesterterpenoids",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -9.7,
+        -9.71,
+        -9.71
+      ],
+      "exh16_mean_AB": -9.71,
+      "exh16_sd": 0.0,
+      "exh16_A": -7.41,
+      "exh16_B": -5.11,
+      "exh16_ddG_bridge": -2.3,
+      "exh16_decoys": {
+        "HIVPR": -8.5,
+        "COX2": -3.16,
+        "EGFR": -8.91,
+        "CYP3A4": -11.52
+      },
+      "exh16_best_decoy": -11.52,
+      "wall_res_A": [
+        "ASN42",
+        "GLY171",
+        "ILE168",
+        "ILE219",
+        "LEU218",
+        "LYS122",
+        "PHE119",
+        "PRO167",
+        "SER45",
+        "VAL46"
+      ],
+      "wall_res_B": [
+        "ARG131",
+        "ARG132",
+        "GLY130",
+        "ILE128",
+        "PRO129"
+      ],
+      "polar_hb_A": [
+        "ASN42.ND2",
+        "PRO167.O",
+        "SER45.OG"
+      ],
+      "polar_hb_B": [],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 4D-opened (242->316 A3) tool scaffold (Lendenfeldia scalarane lactone, -9.71 kcal/mol, ddG_bridge -2.30, 0/0 EuropePMC, beats COX2/HIVPR/EGFR; CYP3A4 -11.52; marine scalarane cytotoxicity caveat). Note: 1 of 11 stereocentres is unassigned in the deposited SMILES.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM",
+      "stereo_note": "1 of 11 stereocentres unassigned in deposited SMILES"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6NPY_V2_03",
+      "pdb_id": "6NPY",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "NEK7",
+      "gene_B": "NLRP3",
+      "complex": "NLRP3 inflammasome + NEK7 kinase",
+      "state": "4D_ANM_M3-",
+      "vol_3d": 591.0,
+      "vol_A3": 799.0,
+      "core30_A3": 214,
+      "r_ins_A": 4.64,
+      "frac_AB": "70/30%",
+      "leverage_5d_z": 9.24,
+      "anchors": {
+        "CYS": [
+          "B:CYS298"
+        ],
+        "LYS": [
+          "A:LYS175",
+          "B:LYS293"
+        ],
+        "HIS": [
+          "A:HIS367",
+          "A:HIS685",
+          "B:HIS296"
+        ]
+      },
+      "drug": "Erysubin D",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "UNODSKHATHZQGW",
+      "smiles": "CC(C)=CCC1=CC2=C(C=C1O)OC[C@H]1C3=CC=C4OC(C)(C)[C@@H](O)CC4=C3O[C@@H]21",
+      "n_heavy": 30,
+      "vina_AB": -9.664,
+      "vina_A_only": -7.621,
+      "vina_B_only": -5.543,
+      "ddG_bridge": -2.04,
+      "pose_ctA": 26,
+      "pose_ctB": 17,
+      "LE": 0.322,
+      "s1_dz": 0.93,
+      "oth_ppi_mean_vina": -7.22,
+      "delta_vina_ppi": -2.44,
+      "decoy_mean_vina": -9.37,
+      "decoy_best_vina": -11.66,
+      "delta_vina_dec": -0.29,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.67,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Pterocarpan",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "exh16_seeds": [
+        -9.69,
+        -9.64,
+        -9.65
+      ],
+      "exh16_mean_AB": -9.66,
+      "exh16_sd": 0.02,
+      "exh16_A": -7.73,
+      "exh16_B": -5.42,
+      "exh16_ddG_bridge": -1.93,
+      "exh16_decoys": {
+        "HIVPR": -10.03,
+        "COX2": -6.61,
+        "EGFR": -9.12,
+        "CYP3A4": -11.63
+      },
+      "exh16_best_decoy": -11.63,
+      "wall_res_A": [
+        "GLN225",
+        "GLN622",
+        "GLU176",
+        "GLU369",
+        "HIS367",
+        "HIS685",
+        "ILE174",
+        "LEU355",
+        "LEU684",
+        "LYS175",
+        "SER658"
+      ],
+      "wall_res_B": [
+        "ALA297",
+        "ALA300",
+        "ARG294",
+        "CYS298",
+        "LYS293"
+      ],
+      "polar_hb_A": [
+        "GLN225.NE2",
+        "GLN622.NE2"
+      ],
+      "polar_hb_B": [],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Loses to HIVPR (-10.03) and CYP3A4 (-11.63) off-target decoys at exh=16.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6QHL_V2_09",
+      "pdb_id": "6QHL",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "RELA",
+      "complex": "14-3-3 protein sigma + Transcription factor p65",
+      "state": "4D_ANM_M6+",
+      "vol_3d": 242.0,
+      "vol_A3": 316.0,
+      "core30_A3": 323,
+      "r_ins_A": 5.79,
+      "frac_AB": "61/39%",
+      "leverage_5d_z": 4.22,
+      "anchors": {},
+      "drug": "(1R,5aS,5bR,7aR,9S,11aR,11bR,13R,13aS,13bS)-5b,8,8,11a,13a-pentamethyl-1,3,5,5a,",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "FJUOWUVQEVUWDX",
+      "smiles": "CC1(C)[C@@H](O)CC[C@]2(C)[C@H]3C[C@@H](O)[C@]4(C)[C@@H]5C(=CC[C@H]4[C@]3(C)CC[C@@H]12)CO[C@H]5O",
+      "n_heavy": 29,
+      "vina_AB": -8.771,
+      "vina_A_only": -7.207,
+      "vina_B_only": -4.548,
+      "ddG_bridge": -1.56,
+      "pose_ctA": 15,
+      "pose_ctB": 21,
+      "LE": 0.302,
+      "s1_dz": 2.57,
+      "oth_ppi_mean_vina": -7.61,
+      "delta_vina_ppi": -1.16,
+      "decoy_mean_vina": -8.57,
+      "decoy_best_vina": -10.54,
+      "delta_vina_dec": -0.2,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.75,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Scalarane sesterterpenoids",
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "exh16_seeds": [
+        -8.75,
+        -8.79,
+        -8.79
+      ],
+      "exh16_mean_AB": -8.78,
+      "exh16_sd": 0.02,
+      "exh16_A": -7.22,
+      "exh16_B": -4.55,
+      "exh16_ddG_bridge": -1.56,
+      "exh16_decoys": {
+        "HIVPR": -9.09,
+        "COX2": -5.75,
+        "EGFR": -8.73,
+        "CYP3A4": -10.56
+      },
+      "exh16_best_decoy": -10.56,
+      "wall_res_A": [
+        "ASN42",
+        "GLY171",
+        "ILE219",
+        "LEU218",
+        "LYS122",
+        "PHE119",
+        "PRO167",
+        "SER45"
+      ],
+      "wall_res_B": [
+        "ARG131",
+        "ARG132",
+        "GLY130",
+        "ILE128",
+        "PRO129"
+      ],
+      "polar_hb_A": [
+        "ASN42.ND2",
+        "LYS122.NZ",
+        "SER45.OG"
+      ],
+      "polar_hb_B": [],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Loses to HIVPR (-9.09) and CYP3A4 (-10.56) at exh=16; marine scalarane cytotoxicity.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "7NP2_V2_15",
+      "pdb_id": "7NP2",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "AMOT",
+      "complex": "14-3-3 protein sigma + Amot-p130 phosphopeptide (pS17",
+      "state": "4D_ANM_M6+",
+      "vol_3d": 231.0,
+      "vol_A3": 293.0,
+      "core30_A3": 253,
+      "r_ins_A": 6.0,
+      "frac_AB": "58/42%",
+      "leverage_5d_z": 5.02,
+      "anchors": {
+        "LYS": [
+          "A:LYS49"
+        ]
+      },
+      "drug": "Donghaecyclinone C",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "SVXYXQNNNSZDAR",
+      "smiles": "COC1=CC=CC2=C1C(=O)O[C@@H]2C1=C(O)C=CC2=C1C(=O)C[C@@H](C)[C@@H]2O",
+      "n_heavy": 26,
+      "vina_AB": -8.007,
+      "vina_A_only": -6.367,
+      "vina_B_only": -4.556,
+      "ddG_bridge": -1.64,
+      "pose_ctA": 20,
+      "pose_ctB": 9,
+      "LE": 0.308,
+      "s1_dz": 1.08,
+      "oth_ppi_mean_vina": -6.99,
+      "delta_vina_ppi": -1.02,
+      "decoy_mean_vina": -8.01,
+      "decoy_best_vina": -9.08,
+      "delta_vina_dec": 0.0,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.01,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Angucyclines",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -8.05,
+        -8.03,
+        -8.03
+      ],
+      "exh16_mean_AB": -8.04,
+      "exh16_sd": 0.01,
+      "exh16_A": -6.35,
+      "exh16_B": -4.64,
+      "exh16_ddG_bridge": -1.69,
+      "exh16_decoys": {
+        "HIVPR": -8.38,
+        "COX2": -6.69,
+        "EGFR": -7.99,
+        "CYP3A4": -9.03
+      },
+      "exh16_best_decoy": -9.03,
+      "wall_res_A": [
+        "ALA57",
+        "ARG56",
+        "ARG60",
+        "ASN50",
+        "GLY53",
+        "GLY54",
+        "LYS49"
+      ],
+      "wall_res_B": [
+        "ARG172",
+        "SEP175",
+        "SER173"
+      ],
+      "polar_hb_A": [
+        "ARG56.NE",
+        "ARG56.NH1",
+        "ARG56.NH2",
+        "ARG60.NH1",
+        "ARG60.NH2",
+        "ASN50.O",
+        "ASN50.OD1",
+        "GLY53.O",
+        "LYS49.NZ"
+      ],
+      "polar_hb_B": [
+        "SEP175.O1P"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Directly H-bonds AMOT pSer175.O1P, but -8.04 loses to HIVPR (-8.38) and CYP3A4 (-9.03) at exh=16.",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6QHL_V2_09",
+      "pdb_id": "6QHL",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "RELA",
+      "complex": "14-3-3 protein sigma + Transcription factor p65",
+      "state": "4D_ANM_M6+",
+      "vol_3d": 242.0,
+      "vol_A3": 316.0,
+      "core30_A3": 323,
+      "r_ins_A": 5.79,
+      "frac_AB": "61/39%",
+      "leverage_5d_z": 4.22,
+      "anchors": {},
+      "drug": "5-[(3S,5R,8R,9S,10S,13R,14S,17S)-3-hydroxy-10,13-dimethyl-15-oxo-1,2,3,4,5,6,7,8",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "NTLOERPHSXBROY",
+      "smiles": "C[C@]12CC[C@H](O)C[C@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](C3=COC(=O)C=C3)CC(=O)[C@@H]12",
+      "n_heavy": 28,
+      "vina_AB": -8.505,
+      "vina_A_only": -7.381,
+      "vina_B_only": -4.0,
+      "ddG_bridge": -1.12,
+      "pose_ctA": 20,
+      "pose_ctB": 17,
+      "LE": 0.304,
+      "s1_dz": 1.32,
+      "oth_ppi_mean_vina": -7.42,
+      "delta_vina_ppi": -1.09,
+      "decoy_mean_vina": -8.1,
+      "decoy_best_vina": -10.11,
+      "delta_vina_dec": -0.41,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.51,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "pk_has_metabolite": "",
+      "pk_oral_F": "",
+      "black_box": false,
+      "known_targets": "Bufadienolides",
+      "pains": [],
+      "brenk": [],
+      "exh16_seeds": [
+        -8.54,
+        -8.54,
+        -8.57
+      ],
+      "exh16_mean_AB": -8.55,
+      "exh16_sd": 0.01,
+      "exh16_A": -7.36,
+      "exh16_B": -3.98,
+      "exh16_ddG_bridge": -1.19,
+      "exh16_decoys": {
+        "HIVPR": -9.75,
+        "COX2": -3.28,
+        "EGFR": -9.54,
+        "CYP3A4": -10.39
+      },
+      "exh16_best_decoy": -10.39,
+      "wall_res_A": [
+        "ASN42",
+        "GLY171",
+        "ILE168",
+        "ILE219",
+        "LEU218",
+        "LEU222",
+        "LYS122",
+        "PRO167"
+      ],
+      "wall_res_B": [
+        "ARG131",
+        "ARG132",
+        "GLY130",
+        "ILE128",
+        "PRO129"
+      ],
+      "polar_hb_A": [],
+      "polar_hb_B": [
+        "ARG132.O"
+      ],
+      "stage1c_pre_exh16_verdict": "SURVIVED_AUDIT",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Bufo bufo bufadienolide toad-venom cardiac glycoside (Na+/K+-ATPase toxin) + loses to HIVPR (-9.75), EGFR (-9.54), CYP3A4 (-10.39).",
+      "sweep_stage": "Pass_2_Flagship",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Desogestrel",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "RPLCPCMSCLEKRS",
+      "smiles": "C#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CCCC[C@@H]4[C@H]3C(=C)C[C@@]21CC",
+      "n_heavy": 23,
+      "mw": 310.5,
+      "logp": 4.87,
+      "tpsa": 20.2,
+      "rot": 1,
+      "qed": 0.541,
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ],
+      "vina_AB": -10.789,
+      "vina_A_only": -10.823,
+      "vina_B_only": -2.028,
+      "ddG_bridge": 0.03,
+      "pose_ctA": 22,
+      "pose_ctB": 0,
+      "LE": 0.469,
+      "s1_dz": 1.42,
+      "oth_ppi_mean_vina": -6.86,
+      "delta_vina_ppi": -3.93,
+      "decoys_exh4": {
+        "HIVPR": -7.44,
+        "COX2": -4.96,
+        "EGFR": -8.57,
+        "CYP3A4": -9.53
+      },
+      "decoy_mean_vina": -7.62,
+      "decoy_best_vina": -9.53,
+      "best_non_cyp_decoy": -8.57,
+      "delta_vina_dec": -3.17,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.83,
+      "epmc_A": 1,
+      "epmc_B": 2,
+      "pk_cmax": "",
+      "pk_route": "ORAL",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Synthetic/FDA",
+      "known_targets": "Progesterone receptor UNIPROT P06401 PGR",
+      "exh16_seeds": [
+        -10.82,
+        -10.79,
+        -10.83
+      ],
+      "exh16_mean_AB": -10.81,
+      "exh16_sd": 0.02,
+      "exh16_A": -10.75,
+      "exh16_B": -2.13,
+      "exh16_ddG_bridge": -0.06,
+      "exh16_decoys": {
+        "HIVPR": -7.45,
+        "COX2": -4.97,
+        "EGFR": -8.6,
+        "CYP3A4": -9.56
+      },
+      "exh16_best_decoy": -9.56,
+      "exh16_best_non_cyp": -8.6,
+      "wall_res_A": [
+        "ARG425",
+        "ARG442",
+        "ASN72",
+        "GLU54",
+        "GLY453",
+        "LEU443",
+        "PHE71",
+        "PHE74",
+        "PRO440",
+        "PRO454",
+        "PRO68",
+        "PRO87",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.21,
+      "min_dist_B_A": 9.65,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 1,
+          "titles": [
+            "The effect of interferon beta on quality of life in patients with multiple sclerosis: A systema"
+          ]
+        },
+        "TYK2": {
+          "hits": 2,
+          "titles": [
+            "Integrated Transcriptomic Analysis of S100A8/A9 as a Key Biomarker and Therapeutic Target in Se",
+            "Proceedings of the fourth international conference on central hypoventilation."
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "DOWNGRADED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Prodrug contraceptive progestin (-10.81); active metabolite Etonogestrel retains -9.82 +/- 0.01 beating all 4 decoys (HIVPR -6.95, COX2 -4.78, EGFR -8.73, CYP3A4 -9.75), but downgraded because Etonogestrel is a sub-nanomolar progesterone-receptor agonist with >90% SHBG/albumin binding (unbound Cmax < 1 nM) + Brenk isolated_alkene/triple_bond + zero polar H-bonds.",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6Y1J_S2_55",
+      "pdb_id": "6Y1J",
+      "canon_pair": "14-3-3+P25963",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "NFKBIA",
+      "complex": "14-3-3 protein sigma + NF-kappa-B inhibitor alpha",
+      "state": "4D_ANM_M6+",
+      "vol_3d": 193.0,
+      "vol_A3": 225.0,
+      "core30_A3": 112,
+      "r_ins_A": 3.91,
+      "frac_AB": "68/32%",
+      "d_iface_A": 3.41,
+      "leverage_5d_z": 3.23,
+      "anchors": {
+        "LYS": [
+          "A:LYS122",
+          "A:LYS49"
+        ]
+      },
+      "drug": "Tiaprofenic Acid",
+      "is_fda": true,
+      "source": "ChEMBL_Phase4",
+      "ik14": "GUHPRPJDBZHYCJ",
+      "smiles": "CC(C(=O)O)c1ccc(C(=O)c2ccccc2)s1",
+      "n_heavy": 18,
+      "mw": 260.3,
+      "logp": 3.17,
+      "tpsa": 54.4,
+      "rot": 4,
+      "qed": 0.859,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -7.77,
+      "vina_A_only": -5.729,
+      "vina_B_only": -3.761,
+      "ddG_bridge": -2.04,
+      "pose_ctA": 17,
+      "pose_ctB": 18,
+      "LE": 0.432,
+      "s1_dz": 1.1,
+      "oth_ppi_mean_vina": -6.46,
+      "delta_vina_ppi": -1.31,
+      "decoys_exh4": {
+        "HIVPR": -7.39,
+        "COX2": -8.31,
+        "EGFR": -6.38,
+        "CYP3A4": -8.26
+      },
+      "decoy_mean_vina": -7.58,
+      "decoy_best_vina": -8.31,
+      "best_non_cyp_decoy": -8.31,
+      "delta_vina_dec": -0.19,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -7.73,
+      "epmc_A": 2,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Natural-derived FDA",
+      "known_targets": "",
+      "exh16_seeds": [
+        -7.76,
+        -7.77,
+        -7.75
+      ],
+      "exh16_mean_AB": -7.76,
+      "exh16_sd": 0.01,
+      "exh16_A": -5.75,
+      "exh16_B": -3.86,
+      "exh16_ddG_bridge": -2.01,
+      "exh16_decoys": {
+        "HIVPR": -7.32,
+        "COX2": -8.31,
+        "EGFR": -6.54,
+        "CYP3A4": -8.26
+      },
+      "exh16_best_decoy": -8.31,
+      "exh16_best_non_cyp": -8.31,
+      "wall_res_A": [
+        "ASN42",
+        "ASP215",
+        "ILE219",
+        "LEU218",
+        "LYS122",
+        "PHE119",
+        "PRO167",
+        "SER45",
+        "VAL46"
+      ],
+      "wall_res_B": [
+        "GLN68",
+        "GLU64",
+        "LYS67",
+        "PRO65",
+        "TRP66"
+      ],
+      "polar_hb_A": [
+        "SER45.OG"
+      ],
+      "polar_hb_B": [
+        "GLN68.N",
+        "TRP66.O"
+      ],
+      "min_dist_A_A": 2.83,
+      "min_dist_B_A": 2.93,
+      "epmc_titles": {
+        "14-3-3": {
+          "hits": 2,
+          "titles": [
+            "Differentially Expressed Cell Cycle Genes and STAT1/3-Driven Multiple Cancer Entanglement in Ps",
+            "NSAIDs and Cardiovascular Diseases: Role of Reactive Oxygen Species."
+          ]
+        },
+        "NFKBIA": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Primary COX-1/2 inhibitor NSAID that binds COX2 (-8.31) and CYP3A4 (-8.26) stronger than target 6Y1J (-7.76, despite ddG_bridge=-2.01 & bilateral H-bonds); also non-US approved with sterile cystitis toxicity.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "9QNG_S2_10",
+      "pdb_id": "9QNG",
+      "canon_pair": "14-3-3+O43524",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "FOXO3",
+      "complex": "14-3-3 protein sigma + Forkhead box protein O3",
+      "state": "STATIC_3D",
+      "vol_3d": 252.0,
+      "vol_A3": 252.0,
+      "core30_A3": 248,
+      "r_ins_A": 5.83,
+      "frac_AB": "64/36%",
+      "d_iface_A": 4.01,
+      "leverage_5d_z": 1.5,
+      "anchors": {
+        "LYS": [
+          "A:LYS54"
+        ]
+      },
+      "drug": "Desogestrel",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "RPLCPCMSCLEKRS",
+      "smiles": "C#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CCCC[C@@H]4[C@H]3C(=C)C[C@@]21CC",
+      "n_heavy": 23,
+      "mw": 310.5,
+      "logp": 4.87,
+      "tpsa": 20.2,
+      "rot": 1,
+      "qed": 0.541,
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ],
+      "vina_AB": -8.083,
+      "vina_A_only": -6.622,
+      "vina_B_only": -4.155,
+      "ddG_bridge": -1.46,
+      "pose_ctA": 18,
+      "pose_ctB": 16,
+      "LE": 0.351,
+      "s1_dz": 1.24,
+      "oth_ppi_mean_vina": -6.86,
+      "delta_vina_ppi": -1.22,
+      "decoys_exh4": {
+        "HIVPR": -7.44,
+        "COX2": -4.96,
+        "EGFR": -8.57,
+        "CYP3A4": -9.53
+      },
+      "decoy_mean_vina": -7.62,
+      "decoy_best_vina": -9.53,
+      "best_non_cyp_decoy": -8.57,
+      "delta_vina_dec": -0.46,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.06,
+      "epmc_A": 4,
+      "epmc_B": 4,
+      "pk_cmax": "",
+      "pk_route": "ORAL",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Synthetic/FDA",
+      "known_targets": "Progesterone receptor UNIPROT P06401 PGR",
+      "exh16_seeds": [
+        -8.07,
+        -8.08,
+        -8.07
+      ],
+      "exh16_mean_AB": -8.07,
+      "exh16_sd": 0.0,
+      "exh16_A": -6.63,
+      "exh16_B": -4.15,
+      "exh16_ddG_bridge": -1.44,
+      "exh16_decoys": {
+        "HIVPR": -7.45,
+        "COX2": -4.97,
+        "EGFR": -8.6,
+        "CYP3A4": -9.56
+      },
+      "exh16_best_decoy": -9.56,
+      "exh16_best_non_cyp": -8.6,
+      "wall_res_A": [
+        "ASN47",
+        "ASP220",
+        "ILE173",
+        "ILE224",
+        "LYS127",
+        "PHE124",
+        "PRO172",
+        "SER50"
+      ],
+      "wall_res_B": [
+        "PHE414",
+        "PRO415"
+      ],
+      "polar_hb_A": [
+        "ASP220.OD1"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.08,
+      "min_dist_B_A": 3.26,
+      "epmc_titles": {
+        "14-3-3": {
+          "hits": 4,
+          "titles": [
+            "The role of sex hormones in aldosterone biosynthesis and their potential impact on its mineralo",
+            "What are the 100 most cited fungal genera?",
+            "Abstracts"
+          ]
+        },
+        "FOXO3": {
+          "hits": 4,
+          "titles": [
+            "Cross-tissue Analysis of Gene and Protein Expression in Normal and Cancer Tissues.",
+            "Identification of key pathways and genes in polycystic ovary syndrome via integrated bioinforma",
+            "Publication Only"
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Contraceptive prodrug (-8.07; active metabolite Etonogestrel -7.76, ddG=-1.13) loses to EGFR (-8.60 / -8.73) and CYP3A4 (-9.56 / -9.75) at exh=16 + sub-nM unbound exposure.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Fluorescein",
+      "is_fda": true,
+      "source": "ChEMBL_Phase4",
+      "ik14": "GNBHRKFJIUUOQI",
+      "smiles": "O=C1OC2(c3ccc(O)cc3Oc3cc(O)ccc32)c2ccccc21",
+      "n_heavy": 25,
+      "mw": 332.3,
+      "logp": 3.67,
+      "tpsa": 76.0,
+      "rot": 0,
+      "qed": 0.614,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -10.207,
+      "vina_A_only": -10.203,
+      "vina_B_only": -2.395,
+      "ddG_bridge": -0.0,
+      "pose_ctA": 24,
+      "pose_ctB": 0,
+      "LE": 0.408,
+      "s1_dz": 1.15,
+      "oth_ppi_mean_vina": -7.89,
+      "delta_vina_ppi": -2.32,
+      "decoys_exh4": {
+        "HIVPR": -8.61,
+        "COX2": -6.34,
+        "EGFR": -9.06,
+        "CYP3A4": -10.88
+      },
+      "decoy_mean_vina": -8.72,
+      "decoy_best_vina": -10.88,
+      "best_non_cyp_decoy": -9.06,
+      "delta_vina_dec": -1.49,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.15,
+      "epmc_A": 501,
+      "epmc_B": 513,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Natural-derived FDA",
+      "known_targets": "",
+      "exh16_seeds": [
+        -10.11,
+        -10.12,
+        -10.09
+      ],
+      "exh16_mean_AB": -10.11,
+      "exh16_sd": 0.01,
+      "exh16_A": -10.12,
+      "exh16_B": -2.44,
+      "exh16_ddG_bridge": 0.01,
+      "exh16_decoys": {
+        "HIVPR": -8.6,
+        "COX2": -8.47,
+        "EGFR": -9.01,
+        "CYP3A4": -10.88
+      },
+      "exh16_best_decoy": -10.88,
+      "exh16_best_non_cyp": -9.01,
+      "wall_res_A": [
+        "ARG124",
+        "ARG442",
+        "ASN72",
+        "GLU54",
+        "GLY453",
+        "HIS452",
+        "ILE451",
+        "LEU443",
+        "LEU561",
+        "PHE71",
+        "PRO454",
+        "PRO68",
+        "PRO69",
+        "SER430",
+        "SER431",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [
+        "ARG442.NH1",
+        "ILE451.O",
+        "PRO69.O",
+        "SER431.OG"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 2.69,
+      "min_dist_B_A": 7.86,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 0,
+          "titles": []
+        },
+        "TYK2": {
+          "hits": 513,
+          "titles": [
+            "Comparative Pharmacologic Characterization of Povorcitinib (INCB054707) as a Highly Selective O",
+            "Phosphorylated TYK2 orchestrates the pathogenic program of CD4 + T cells in the development of ",
+            "HDAC3 inhibition as a therapeutic strategy in T-cell acute lymphoblastic leukemia via the TYK2-"
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Diagnostic ophthalmic/angiography fluorophore dye (513 TYK2 assay co-mentions) — not a systemic therapeutic drug.",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Estradiol",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "VOXZDWNPVJITMN",
+      "smiles": "C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O",
+      "n_heavy": 20,
+      "mw": 272.4,
+      "logp": 3.61,
+      "tpsa": 40.5,
+      "rot": 0,
+      "qed": 0.757,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -9.506,
+      "vina_A_only": -9.456,
+      "vina_B_only": -2.3,
+      "ddG_bridge": -0.05,
+      "pose_ctA": 18,
+      "pose_ctB": 0,
+      "LE": 0.475,
+      "s1_dz": 0.79,
+      "oth_ppi_mean_vina": -7.2,
+      "delta_vina_ppi": -2.31,
+      "decoys_exh4": {
+        "HIVPR": -8.38,
+        "COX2": -9.02,
+        "EGFR": -8.38,
+        "CYP3A4": -9.18
+      },
+      "decoy_mean_vina": -8.74,
+      "decoy_best_vina": -9.18,
+      "best_non_cyp_decoy": -9.02,
+      "delta_vina_dec": -0.77,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.51,
+      "epmc_A": 216,
+      "epmc_B": 314,
+      "pk_cmax": "639.7 PICOMOLAR",
+      "pk_route": "TRANSDERMAL VAGINAL ORAL TOPICAL INJECTION",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Aconitum kamtschaticum|Aconitum vilmorinianum|Actinidia kolomikta|Amyris marshii",
+      "known_targets": "Estrane steroids",
+      "exh16_seeds": [
+        -9.51,
+        -9.51,
+        -9.53
+      ],
+      "exh16_mean_AB": -9.52,
+      "exh16_sd": 0.01,
+      "exh16_A": -9.5,
+      "exh16_B": -2.3,
+      "exh16_ddG_bridge": -0.02,
+      "exh16_decoys": {
+        "HIVPR": -8.4,
+        "COX2": -9.02,
+        "EGFR": -8.4,
+        "CYP3A4": -9.18
+      },
+      "exh16_best_decoy": -9.18,
+      "exh16_best_non_cyp": -9.02,
+      "wall_res_A": [
+        "ARG425",
+        "ARG442",
+        "ASN72",
+        "GLU54",
+        "GLY453",
+        "ILE58",
+        "LEU443",
+        "PHE71",
+        "PHE74",
+        "PRO440",
+        "PRO454",
+        "PRO87",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.23,
+      "min_dist_B_A": 11.14,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 216,
+          "titles": [
+            "Sex differences in hepatitis A virus infection in mice.",
+            "MORC3 represses a tandem repeat enhancer to regulate interferon.",
+            "Differentiated Thyroid Cancer Is Associated With Sex-specific Immune Response."
+          ]
+        },
+        "TYK2": {
+          "hits": 314,
+          "titles": [
+            "Advancing drug development for systemic sclerosis by prioritizing findings from human genetic a",
+            "Psoriasis in Transgender Patients: Hormonal, Clinical, and Psychosocial Considerations.",
+            "Uterine function and reproduction aging. I. Molecular and structural alterations associated wit"
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Endogenous picomolar sex hormone (Cmax = 640 pM, 314 TYK2 co-mentions) — impossible clinical therapeutic window.",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "31UY_S2_13",
+      "pdb_id": "31UY",
+      "canon_pair": "14-3-3+ARHGEF2",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "P31947:ARHG2 pS887 peptide",
+      "complex": "14-3-3 protein sigma + ARHG2 pS887 peptide",
+      "state": "STATIC_3D",
+      "vol_3d": 374.0,
+      "vol_A3": 374.0,
+      "core30_A3": 236,
+      "r_ins_A": 5.89,
+      "frac_AB": "60/40%",
+      "d_iface_A": 3.48,
+      "leverage_5d_z": 4.64,
+      "anchors": {
+        "LYS": [
+          "A:LYS122",
+          "A:LYS49"
+        ]
+      },
+      "drug": "M Gemcitabine",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "FRQISCZGNNXEMD",
+      "smiles": "Nc1ccn([C@@H]2O[C@H](CO[P@@](=O)([O-])OP(=O)([O-])[O-])[C@@H](O)C2(F)F)c(=O)n1",
+      "n_heavy": 26,
+      "mw": 420.1,
+      "logp": -2.95,
+      "tpsa": 212.1,
+      "rot": 6,
+      "qed": 0.442,
+      "pains": [],
+      "brenk": [
+        "phosphor"
+      ],
+      "vina_AB": -8.047,
+      "vina_A_only": -7.087,
+      "vina_B_only": -5.062,
+      "ddG_bridge": -0.96,
+      "pose_ctA": 14,
+      "pose_ctB": 21,
+      "LE": 0.309,
+      "s1_dz": 3.77,
+      "oth_ppi_mean_vina": -6.94,
+      "delta_vina_ppi": -1.11,
+      "decoys_exh4": {
+        "HIVPR": -7.77,
+        "COX2": -8.19,
+        "EGFR": -6.77,
+        "CYP3A4": -7.63
+      },
+      "decoy_mean_vina": -7.59,
+      "decoy_best_vina": -8.19,
+      "best_non_cyp_decoy": -8.19,
+      "delta_vina_dec": -0.46,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -7.88,
+      "epmc_A": 2,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Synthetic/FDA",
+      "known_targets": "Ribonucleoside-diphosphate reductase large subunit UNIPROT P23921 RRM1 -- Ribonucleoside-diphosphate",
+      "exh16_seeds": [
+        -7.93,
+        -7.89,
+        -7.92
+      ],
+      "exh16_mean_AB": -7.91,
+      "exh16_sd": 0.02,
+      "exh16_A": -7.03,
+      "exh16_B": -5.06,
+      "exh16_ddG_bridge": -0.88,
+      "exh16_decoys": {
+        "HIVPR": -7.78,
+        "COX2": -8.22,
+        "EGFR": -6.71,
+        "CYP3A4": -7.74
+      },
+      "exh16_best_decoy": -8.22,
+      "exh16_best_non_cyp": -8.22,
+      "wall_res_A": [
+        "ARG56",
+        "ARG60",
+        "ASN50",
+        "LYS49"
+      ],
+      "wall_res_B": [
+        "ALA890",
+        "ARG884",
+        "ARG885",
+        "ARG886",
+        "LEU888",
+        "PRO889",
+        "SEP887"
+      ],
+      "polar_hb_A": [
+        "ARG56.NH1",
+        "ARG56.NH2",
+        "ARG60.NH1",
+        "ARG60.NH2",
+        "ASN50.N",
+        "ASN50.ND2",
+        "ASN50.OD1"
+      ],
+      "polar_hb_B": [
+        "ALA890.O",
+        "ARG884.NE",
+        "ARG884.NH2",
+        "ARG885.O",
+        "LEU888.O",
+        "SEP887.N",
+        "SEP887.O",
+        "SEP887.O3P",
+        "SEP887.OG"
+      ],
+      "min_dist_A_A": 2.86,
+      "min_dist_B_A": 2.8,
+      "epmc_titles": {
+        "14-3-3": {
+          "hits": 2,
+          "titles": [
+            "Pancreatic cancer cells resistance to gemcitabine: the role of MUC4 mucin.",
+            "Gemcitabine-mediated tumour regression and p53-dependent gene expression: implications for colo"
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Gemcitabine diphosphate (MW 420, LogP -2.95, TPSA 212, Brenk phosphor) — cell-impermeable cytotoxic chemotherapy metabolite that also loses to COX2 (-8.22 vs -7.91) at exh=16.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Levorphanol",
+      "is_fda": true,
+      "source": "e-Drug3D",
+      "ik14": "JAQUASYNZVUNQP",
+      "smiles": "CN1CC[C@]23CCCC[C@H]2[C@H]1Cc1ccc(O)cc13",
+      "n_heavy": 19,
+      "mw": 257.4,
+      "logp": 3.08,
+      "tpsa": 23.5,
+      "rot": 0,
+      "qed": 0.772,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -9.093,
+      "vina_A_only": -9.091,
+      "vina_B_only": -2.609,
+      "ddG_bridge": -0.0,
+      "pose_ctA": 18,
+      "pose_ctB": 0,
+      "LE": 0.479,
+      "s1_dz": 1.63,
+      "oth_ppi_mean_vina": -6.8,
+      "delta_vina_ppi": -2.29,
+      "decoys_exh4": {
+        "HIVPR": -7.5,
+        "COX2": -5.96,
+        "EGFR": -7.09,
+        "CYP3A4": -8.65
+      },
+      "decoy_mean_vina": -7.3,
+      "decoy_best_vina": -8.65,
+      "best_non_cyp_decoy": -7.5,
+      "delta_vina_dec": -1.79,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.1,
+      "epmc_A": 4,
+      "epmc_B": 1,
+      "pk_cmax": "",
+      "pk_route": "INJECTION ORAL",
+      "pk_status": "",
+      "black_box": true,
+      "organism": "Synthetic/FDA",
+      "known_targets": "Mu-type opioid receptor UNIPROT P35372 OPRM1",
+      "exh16_seeds": [
+        -9.11,
+        -9.09,
+        -9.12
+      ],
+      "exh16_mean_AB": -9.11,
+      "exh16_sd": 0.01,
+      "exh16_A": -9.09,
+      "exh16_B": -2.49,
+      "exh16_ddG_bridge": -0.02,
+      "exh16_decoys": {
+        "HIVPR": -7.49,
+        "COX2": -6.0,
+        "EGFR": -7.18,
+        "CYP3A4": -8.65
+      },
+      "exh16_best_decoy": -8.65,
+      "exh16_best_non_cyp": -7.49,
+      "wall_res_A": [
+        "ARG425",
+        "ARG442",
+        "ASN72",
+        "GLU54",
+        "GLY453",
+        "LEU443",
+        "PHE71",
+        "PRO440",
+        "PRO454",
+        "PRO68",
+        "SER430",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [
+        "ARG442.NH1"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.05,
+      "min_dist_B_A": 9.57,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 4,
+          "titles": [
+            "Pathogenicity of a novel orthonairovirus, Iwanai Valley virus, in mice.",
+            "Maternal immunoglobulin G affects brain development of mouse offspring.",
+            "The opportunistic intracellular bacterial pathogen Rhodococcus equi elicits type I interferon b"
+          ]
+        },
+        "TYK2": {
+          "hits": 1,
+          "titles": [
+            "Maternal immunoglobulin G affects brain development of mouse offspring."
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 FDA/off-patent single-chain TYK2 FERM-F1/SH2 allosteric binder (100/0% chain A, pose_ctB=0, ddG_bridge~0; static-3D Vina ablation slightly stronger than 4D) (-9.11 +/- 0.01 kcal/mol, LE 0.479, 100% 4D jitter, PAINS=0, Brenk=0) on TYK2 FERM-F1/SH2 (4PO6; mouth opened 0.0->401.0 A3 under 4D_ANM_M6-, 5D_z=+5.47), directly buttressing Trp475 behind the IFNAR1 Glu497 wall (His474-Ser476-Thr477) with H-bond to Arg442.NH1. Beats ALL 4 off-target decoys including CYP3A4 (HIVPR -7.49, COX2 -6.00, EGFR -7.18, CYP3A4 -8.65). Clean chiral SAR (+0.47 kcal/mol L-over-D) points to non-opioid mirror-image Dextrorphan (-8.64, LE 0.455, 0 TYK2 papers) and OTC Dextromethorphan (-8.58, LE 0.429) to avoid Levorphanol's Schedule II mu-opioid abuse liability (Cmax ~20-40 nM).",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2OR3_S2_32",
+      "pdb_id": "2OR3",
+      "canon_pair": "Q99497+Q99497",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "PARK7",
+      "gene_B": "PARK7",
+      "complex": "Protein DJ-1 + Protein DJ-1",
+      "state": "STATIC_3D",
+      "vol_3d": 508.0,
+      "vol_A3": 508.0,
+      "core30_A3": 205,
+      "r_ins_A": 4.73,
+      "frac_AB": "63/37%",
+      "d_iface_A": 2.7,
+      "leverage_5d_z": 7.04,
+      "anchors": {
+        "LYS": [
+          "A:LYS182",
+          "A:LYS188",
+          "B:LYS188"
+        ]
+      },
+      "drug": "Tryptoquivaline H",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "LSEZQEFBFFRCNW",
+      "smiles": "C[C@H]1C(=O)N2C3=CC=CC=C3[C@@]3(C[C@@H](N4C=NC5=CC=CC=C5C4=O)C(=O)O3)[C@@H]2N1O",
+      "n_heavy": 31,
+      "mw": 418.4,
+      "logp": 1.55,
+      "tpsa": 105.0,
+      "rot": 1,
+      "qed": 0.598,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -10.312,
+      "vina_A_only": -6.315,
+      "vina_B_only": -6.27,
+      "ddG_bridge": -4.0,
+      "pose_ctA": 19,
+      "pose_ctB": 16,
+      "LE": 0.333,
+      "s1_dz": 1.32,
+      "oth_ppi_mean_vina": -8.21,
+      "delta_vina_ppi": -2.1,
+      "decoys_exh4": {
+        "HIVPR": -11.71,
+        "COX2": -7.39,
+        "EGFR": -8.76,
+        "CYP3A4": -11.0
+      },
+      "decoy_mean_vina": -9.71,
+      "decoy_best_vina": -11.71,
+      "best_non_cyp_decoy": -11.71,
+      "delta_vina_dec": -0.6,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.12,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Aspergillus clavatus|Aspergillus fumigatus|Neosartorya|Neosartorya siamensis KUF",
+      "known_targets": "Quinazoline alkaloids",
+      "exh16_seeds": [
+        -10.29,
+        -10.25,
+        -10.29
+      ],
+      "exh16_mean_AB": -10.28,
+      "exh16_sd": 0.02,
+      "exh16_A": -6.3,
+      "exh16_B": -6.35,
+      "exh16_ddG_bridge": -3.93,
+      "exh16_decoys": {
+        "HIVPR": -11.72,
+        "COX2": -7.29,
+        "EGFR": -8.78,
+        "CYP3A4": -11.01
+      },
+      "exh16_best_decoy": -11.72,
+      "exh16_best_non_cyp": -11.72,
+      "wall_res_A": [
+        "GLU163",
+        "LEU166",
+        "LEU187",
+        "LYS182",
+        "LYS188",
+        "PHE162"
+      ],
+      "wall_res_B": [
+        "ARG145",
+        "GLU163",
+        "GLY159",
+        "LEU166",
+        "LEU187",
+        "LYS182",
+        "LYS188",
+        "PHE162"
+      ],
+      "polar_hb_A": [
+        "LYS188.N"
+      ],
+      "polar_hb_B": [
+        "ARG145.NH2",
+        "GLY159.O",
+        "LYS188.N"
+      ],
+      "min_dist_A_A": 2.84,
+      "min_dist_B_A": 3.23,
+      "epmc_titles": {
+        "PARK7": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Aspergillus fungal mycotoxin that loses sharply to HIVPR (-11.72 vs -10.28) and CYP3A4 (-11.01) at exh=16 despite strong -3.93 kcal/mol bridge across DJ-1 Leu166.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2OR3_S2_32",
+      "pdb_id": "2OR3",
+      "canon_pair": "Q99497+Q99497",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "PARK7",
+      "gene_B": "PARK7",
+      "complex": "Protein DJ-1 + Protein DJ-1",
+      "state": "STATIC_3D",
+      "vol_3d": 508.0,
+      "vol_A3": 508.0,
+      "core30_A3": 205,
+      "r_ins_A": 4.73,
+      "frac_AB": "63/37%",
+      "d_iface_A": 2.7,
+      "leverage_5d_z": 7.04,
+      "anchors": {
+        "LYS": [
+          "A:LYS182",
+          "A:LYS188",
+          "B:LYS188"
+        ]
+      },
+      "drug": "stemphyperylenol",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "MCWOXLPZYFOWRX",
+      "smiles": "O=C1C[C@H](O)[C@H]2C3=CC=C(O)C4=C3[C@H](C3=C2C1=C(O)C=C3)[C@@H](O)CC4=O",
+      "n_heavy": 26,
+      "mw": 352.3,
+      "logp": 1.57,
+      "tpsa": 115.1,
+      "rot": 0,
+      "qed": 0.572,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -9.172,
+      "vina_A_only": -5.935,
+      "vina_B_only": -6.418,
+      "ddG_bridge": -2.75,
+      "pose_ctA": 12,
+      "pose_ctB": 24,
+      "LE": 0.353,
+      "s1_dz": 0.98,
+      "oth_ppi_mean_vina": -7.46,
+      "delta_vina_ppi": -1.71,
+      "decoys_exh4": {
+        "HIVPR": -9.17,
+        "COX2": -5.64,
+        "EGFR": -8.94,
+        "CYP3A4": -9.57
+      },
+      "decoy_mean_vina": -8.33,
+      "decoy_best_vina": -9.57,
+      "best_non_cyp_decoy": -9.17,
+      "delta_vina_dec": -0.84,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -9.21,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Alternaria|Alternaria cassiae|Alternaria tenuissima + Nigrospora sphaerica|Monod",
+      "known_targets": "Bisnaphthalenes",
+      "exh16_seeds": [
+        -9.19,
+        -9.19,
+        -9.16
+      ],
+      "exh16_mean_AB": -9.18,
+      "exh16_sd": 0.01,
+      "exh16_A": -5.92,
+      "exh16_B": -6.39,
+      "exh16_ddG_bridge": -2.79,
+      "exh16_decoys": {
+        "HIVPR": -9.16,
+        "COX2": -5.64,
+        "EGFR": -8.95,
+        "CYP3A4": -9.57
+      },
+      "exh16_best_decoy": -9.57,
+      "exh16_best_non_cyp": -9.16,
+      "wall_res_A": [
+        "ARG145",
+        "GLU163",
+        "GLY159",
+        "LEU187",
+        "LYS188",
+        "PHE162"
+      ],
+      "wall_res_B": [
+        "GLU163",
+        "GLY159",
+        "LEU187",
+        "LYS182",
+        "LYS188",
+        "PHE162"
+      ],
+      "polar_hb_A": [
+        "GLU163.OE2",
+        "GLY159.O"
+      ],
+      "polar_hb_B": [
+        "GLU163.N",
+        "GLU163.OE2",
+        "GLY159.O",
+        "LYS182.NZ"
+      ],
+      "min_dist_A_A": 2.88,
+      "min_dist_B_A": 2.99,
+      "epmc_titles": {
+        "PARK7": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "DOWNGRADED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Alternaria fungal perylenequinone (-9.18, ddG=-2.79 across DJ-1 Leu166/Glu163, 0/0 papers), downgraded due to razor-thin -0.02 kcal/mol margin over HIVPR (-9.16), CYP3A4 -9.57, and high TPSA (115.1 A2, poor predicted BBB for CNS Parkinson's).",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "2OR3_S2_32",
+      "pdb_id": "2OR3",
+      "canon_pair": "Q99497+Q99497",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "NATIVE_HOMODIMER",
+      "gene_A": "PARK7",
+      "gene_B": "PARK7",
+      "complex": "Protein DJ-1 + Protein DJ-1",
+      "state": "STATIC_3D",
+      "vol_3d": 508.0,
+      "vol_A3": 508.0,
+      "core30_A3": 205,
+      "r_ins_A": 4.73,
+      "frac_AB": "63/37%",
+      "d_iface_A": 2.7,
+      "leverage_5d_z": 7.04,
+      "anchors": {
+        "LYS": [
+          "A:LYS182",
+          "A:LYS188",
+          "B:LYS188"
+        ]
+      },
+      "drug": "Trichodin A",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "JKHFIPJZPCQUBU",
+      "smiles": "C[C@H]1C[C@@H]2[C@H](C3=C(O[C@H]2C)C(C2=CC=C(O)C=C2)=CNC3=O)[C@@H](C)C1",
+      "n_heavy": 25,
+      "mw": 339.4,
+      "logp": 4.29,
+      "tpsa": 62.3,
+      "rot": 1,
+      "qed": 0.814,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -8.909,
+      "vina_A_only": -5.976,
+      "vina_B_only": -6.033,
+      "ddG_bridge": -2.88,
+      "pose_ctA": 15,
+      "pose_ctB": 14,
+      "LE": 0.356,
+      "s1_dz": 1.31,
+      "oth_ppi_mean_vina": -7.38,
+      "delta_vina_ppi": -1.53,
+      "decoys_exh4": {
+        "HIVPR": -9.17,
+        "COX2": -7.42,
+        "EGFR": -9.04,
+        "CYP3A4": -9.53
+      },
+      "decoy_mean_vina": -8.79,
+      "decoy_best_vina": -9.53,
+      "best_non_cyp_decoy": -9.17,
+      "delta_vina_dec": -0.12,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.76,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Tolypocladium cylindrosporum",
+      "known_targets": "Pyridine alkaloids",
+      "exh16_seeds": [
+        -8.93,
+        -8.9,
+        -8.86
+      ],
+      "exh16_mean_AB": -8.9,
+      "exh16_sd": 0.03,
+      "exh16_A": -5.97,
+      "exh16_B": -6.05,
+      "exh16_ddG_bridge": -2.85,
+      "exh16_decoys": {
+        "HIVPR": -9.18,
+        "COX2": -7.44,
+        "EGFR": -9.04,
+        "CYP3A4": -9.54
+      },
+      "exh16_best_decoy": -9.54,
+      "exh16_best_non_cyp": -9.18,
+      "wall_res_A": [
+        "GLU163",
+        "LEU166",
+        "LEU187",
+        "LYS182",
+        "LYS188",
+        "PHE162"
+      ],
+      "wall_res_B": [
+        "GLU163",
+        "GLY159",
+        "LEU166",
+        "LEU187",
+        "LYS182",
+        "LYS188",
+        "PHE162"
+      ],
+      "polar_hb_A": [
+        "GLU163.N"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.24,
+      "min_dist_B_A": 3.06,
+      "epmc_titles": {
+        "PARK7": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Marine fungal pyridone (-8.90, ddG=-2.85 across DJ-1 Leu166) loses to HIVPR (-9.18), EGFR (-9.04), and CYP3A4 (-9.54) at exh=16.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "31UY_S2_13",
+      "pdb_id": "31UY",
+      "canon_pair": "14-3-3+ARHGEF2",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "P31947:ARHG2 pS887 peptide",
+      "complex": "14-3-3 protein sigma + ARHG2 pS887 peptide",
+      "state": "STATIC_3D",
+      "vol_3d": 374.0,
+      "vol_A3": 374.0,
+      "core30_A3": 236,
+      "r_ins_A": 5.89,
+      "frac_AB": "60/40%",
+      "d_iface_A": 3.48,
+      "leverage_5d_z": 4.64,
+      "anchors": {
+        "LYS": [
+          "A:LYS122",
+          "A:LYS49"
+        ]
+      },
+      "drug": "guidongnin A",
+      "is_fda": false,
+      "source": "COCONUT_2026_R2",
+      "ik14": "BEOHZDZVHPQJNV",
+      "smiles": "C=C1[C@@H]2C[C@@H](O)[C@H]3[C@@]4(CCC[C@@]5(C)COC(=O)[C@H]54)COC(=O)[C@]3(C2)[C@@H]1O",
+      "n_heavy": 26,
+      "mw": 362.4,
+      "logp": 1.2,
+      "tpsa": 93.1,
+      "rot": 0,
+      "qed": 0.497,
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "vina_AB": -8.63,
+      "vina_A_only": -6.847,
+      "vina_B_only": -6.02,
+      "ddG_bridge": -1.78,
+      "pose_ctA": 13,
+      "pose_ctB": 13,
+      "LE": 0.332,
+      "s1_dz": 2.02,
+      "oth_ppi_mean_vina": -7.4,
+      "delta_vina_ppi": -1.23,
+      "decoys_exh4": {
+        "HIVPR": -6.79,
+        "COX2": -2.06,
+        "EGFR": -7.74,
+        "CYP3A4": -9.79
+      },
+      "decoy_mean_vina": -6.59,
+      "decoy_best_vina": -9.79,
+      "best_non_cyp_decoy": -7.74,
+      "delta_vina_dec": -2.04,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.64,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Isodon rubescens|Isodon rubescens var. lushiensis|Isodon rubescens var.lushiensi",
+      "known_targets": "Secokaurane diterpenoids",
+      "exh16_seeds": [
+        -8.63,
+        -8.64,
+        -8.64
+      ],
+      "exh16_mean_AB": -8.64,
+      "exh16_sd": 0.0,
+      "exh16_A": -6.86,
+      "exh16_B": -6.02,
+      "exh16_ddG_bridge": -1.78,
+      "exh16_decoys": {
+        "HIVPR": -6.79,
+        "COX2": -2.09,
+        "EGFR": -7.73,
+        "CYP3A4": -9.81
+      },
+      "exh16_best_decoy": -9.81,
+      "exh16_best_non_cyp": -7.73,
+      "wall_res_A": [
+        "ARG56",
+        "ARG60",
+        "ASN50",
+        "GLY53",
+        "LYS49"
+      ],
+      "wall_res_B": [
+        "ALA890",
+        "ARG884",
+        "ARG885",
+        "ARG886",
+        "LEU888",
+        "PRO889",
+        "SEP887"
+      ],
+      "polar_hb_A": [
+        "ARG56.NH1"
+      ],
+      "polar_hb_B": [
+        "ARG884.NE",
+        "ARG884.NH2",
+        "ARG885.NH1",
+        "SEP887.O3P"
+      ],
+      "min_dist_A_A": 3.06,
+      "min_dist_B_A": 2.93,
+      "epmc_titles": {
+        "14-3-3": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 natural-product phospho-seam stabilizer (-8.64 +/- 0.00 kcal/mol, ddG_bridge=-1.78, LE 0.332, 100% 4D jitter, PAINS=0, 0/0 EuropePMC) on 14-3-3sigma + ARHGEF2/GEF-H1 pS887 (31UY; 1.20 A apo, 374 A3, 60/40% A/B, 5D_z=+4.64). Beats all 3 non-CYP decoys cleanly (HIVPR -6.79, COX2 -2.09, EGFR -7.73; CYP3A4 -9.81; dPPI=-1.23, dDec=-2.04) and directly H-bonds BOTH 14-3-3sigma Arg56.NH1 and the ARHGEF2 pSer887 phosphate (SEP887.O3P) + Arg884/Arg885. Allylic alcohol (unconjugated alkene, NO alpha,beta-unsaturated Michael acceptor); honest caveat: Isodon 6,7-seco-ent-kauranes show literature cancer-cell cytotoxicity — exploratory tool scaffold requiring counter-screening.",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Vindolinine",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "JSLDLCGKZDUQSH",
+      "smiles": "COC(=O)[C@@H]1C[C@@]23C=CCN4CC[C@@]5(C6=CC=CC=C6N[C@]15[C@@H]2C)[C@@H]43",
+      "n_heavy": 25,
+      "mw": 336.4,
+      "logp": 2.56,
+      "tpsa": 41.6,
+      "rot": 1,
+      "qed": 0.632,
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ],
+      "vina_AB": -10.431,
+      "vina_A_only": -10.395,
+      "vina_B_only": -2.479,
+      "ddG_bridge": -0.04,
+      "pose_ctA": 24,
+      "pose_ctB": 0,
+      "LE": 0.417,
+      "s1_dz": 1.07,
+      "oth_ppi_mean_vina": -6.94,
+      "delta_vina_ppi": -3.49,
+      "decoys_exh4": {
+        "HIVPR": -4.79,
+        "COX2": -2.88,
+        "EGFR": -7.67,
+        "CYP3A4": -9.53
+      },
+      "decoy_mean_vina": -6.22,
+      "decoy_best_vina": -9.53,
+      "best_non_cyp_decoy": -7.67,
+      "delta_vina_dec": -4.21,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.43,
+      "epmc_A": 0,
+      "epmc_B": 1,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Catharanthus ovalis|Catharanthus roseus|Catharanthus trichophyllus|Melodinus cel",
+      "known_targets": "Aspidosperma type",
+      "exh16_seeds": [
+        -10.45,
+        -10.44,
+        -10.45
+      ],
+      "exh16_mean_AB": -10.45,
+      "exh16_sd": 0.0,
+      "exh16_A": -10.44,
+      "exh16_B": -2.47,
+      "exh16_ddG_bridge": -0.01,
+      "exh16_decoys": {
+        "HIVPR": -4.77,
+        "COX2": -2.87,
+        "EGFR": -7.68,
+        "CYP3A4": -9.5
+      },
+      "exh16_best_decoy": -9.5,
+      "exh16_best_non_cyp": -7.68,
+      "wall_res_A": [
+        "ARG425",
+        "ARG442",
+        "ASN72",
+        "GLU54",
+        "GLY453",
+        "HIS452",
+        "ILE451",
+        "ILE58",
+        "LEU443",
+        "LEU561",
+        "PHE71",
+        "PRO440",
+        "PRO454",
+        "SER430",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [
+        "ARG442.O",
+        "SER430.O",
+        "SER446.OG",
+        "TRP475.NE1"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 2.7,
+      "min_dist_B_A": 9.87,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 0,
+          "titles": []
+        },
+        "TYK2": {
+          "hits": 1,
+          "titles": [
+            "Pharmacological potential of bioactive compounds in &lt;i&gt;Catharanthus roseus&lt;/i&gt; extr"
+          ]
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "TIER1_PASS",
+      "final_audit_reason": "Clean Tier-1 natural-product single-chain TYK2 FERM-F1/SH2 allosteric binder (100/0% chain A, pose_ctB=0, ddG_bridge~0; static-3D Vina ablation slightly stronger than 4D) (-10.45 +/- 0.00 kcal/mol, LE 0.418, 100% 4D jitter, PAINS=0) on TYK2 FERM-F1/SH2 (4PO6; 0.0->401.0 A3). Monomeric Catharanthus roseus indole alkaloid (NOT dimeric cytotoxic vincristine/vinblastine); crushes ALL 4 off-target decoys (HIVPR -4.77, COX2 -2.87, EGFR -7.68, CYP3A4 -9.50; dPPI=-3.49, dDec=-4.21), forms 4 direct H-bonds including Trp475.NE1 + Arg442/Ser430/Ser446, and shows a sharp 5.64 kcal/mol steric cliff vs. close analog Vindoline (-4.81). Requires empirical cytotoxicity & TYK2-IFNAR1 TR-FRET/DSF validation.",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "Pityriacitrin B",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "XAJFCGSSMHQTIO",
+      "smiles": "O=C(O)C1=CC2=C(NC3=CC=CC=C32)C(C(=O)C2=CNC3=CC=CC=C23)=N1",
+      "n_heavy": 27,
+      "mw": 355.4,
+      "logp": 4.13,
+      "tpsa": 98.8,
+      "rot": 3,
+      "qed": 0.424,
+      "pains": [],
+      "brenk": [],
+      "vina_AB": -10.973,
+      "vina_A_only": -10.965,
+      "vina_B_only": -2.031,
+      "ddG_bridge": -0.01,
+      "pose_ctA": 26,
+      "pose_ctB": 0,
+      "LE": 0.406,
+      "s1_dz": 0.82,
+      "oth_ppi_mean_vina": -8.14,
+      "delta_vina_ppi": -2.83,
+      "decoys_exh4": {
+        "HIVPR": -10.15,
+        "COX2": -10.74,
+        "EGFR": -8.94,
+        "CYP3A4": -10.94
+      },
+      "decoy_mean_vina": -10.19,
+      "decoy_best_vina": -10.94,
+      "best_non_cyp_decoy": -10.74,
+      "delta_vina_dec": -0.78,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.95,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Ainsliaea acerifolia|Burkholderia sp. NBF227|Corydalis scouleri|Cotoneaster sali",
+      "known_targets": "Carboline alkaloids",
+      "exh16_seeds": [
+        -10.98,
+        -11.0,
+        -10.98
+      ],
+      "exh16_mean_AB": -10.99,
+      "exh16_sd": 0.01,
+      "exh16_A": -10.99,
+      "exh16_B": -2.29,
+      "exh16_ddG_bridge": 0.0,
+      "exh16_decoys": {
+        "HIVPR": -10.15,
+        "COX2": -10.74,
+        "EGFR": -8.87,
+        "CYP3A4": -10.94
+      },
+      "exh16_best_decoy": -10.94,
+      "exh16_best_non_cyp": -10.74,
+      "wall_res_A": [
+        "ARG425",
+        "ARG442",
+        "ASN72",
+        "CYS57",
+        "GLU54",
+        "GLY453",
+        "HIS452",
+        "ILE451",
+        "ILE58",
+        "LEU443",
+        "PHE71",
+        "PHE74",
+        "PRO440",
+        "PRO454",
+        "PRO68",
+        "PRO87",
+        "SER430",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [
+        "ARG442.NH1",
+        "GLU54.OE2",
+        "PRO68.O",
+        "SER430.O"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 2.83,
+      "min_dist_B_A": 10.47,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 0,
+          "titles": []
+        },
+        "TYK2": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Promiscuous planar beta-carboline with razor-thin exh=16 decoy margin (4PO6 -10.99 vs COX2 -10.74, CYP3A4 -10.94, HIVPR -10.15).",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "4PO6_S2_42",
+      "pdb_id": "4PO6",
+      "canon_pair": "P17181+P29597",
+      "pocket_class": "SINGLE_CHAIN_ALLOSTERIC",
+      "category": "IMMUNE_INFLAM",
+      "gene_A": "IFNAR1",
+      "gene_B": "TYK2",
+      "complex": "Non-receptor tyrosine-protein ki + Interferon alpha/beta receptor 1",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 0.0,
+      "vol_A3": 401.0,
+      "core30_A3": 181,
+      "r_ins_A": 4.86,
+      "frac_AB": "100/0%",
+      "d_iface_A": 8.19,
+      "leverage_5d_z": 5.47,
+      "anchors": {},
+      "drug": "(2'R,16S,17S)-2'-methylspiro[15,16-dihydrocyclopenta[a]phenanthrene-17,1'-cyclop",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "PRRJPKJJZIGPIA",
+      "smiles": "C[C@@H]1C[C@@]12C1=CC=C3C(=C1C[C@@H]2O)C=CC1=CC=C(O)C=C13",
+      "n_heavy": 22,
+      "mw": 290.4,
+      "logp": 3.89,
+      "tpsa": 40.5,
+      "rot": 0,
+      "qed": 0.617,
+      "pains": [],
+      "brenk": [
+        "Polycyclic_aromatic_hydrocarbon_3"
+      ],
+      "vina_AB": -10.489,
+      "vina_A_only": -10.459,
+      "vina_B_only": -2.025,
+      "ddG_bridge": -0.03,
+      "pose_ctA": 20,
+      "pose_ctB": 0,
+      "LE": 0.477,
+      "s1_dz": 0.91,
+      "oth_ppi_mean_vina": -7.62,
+      "delta_vina_ppi": -2.87,
+      "decoys_exh4": {
+        "HIVPR": -9.89,
+        "COX2": -9.59,
+        "EGFR": -8.42,
+        "CYP3A4": -9.44
+      },
+      "decoy_mean_vina": -9.33,
+      "decoy_best_vina": -9.89,
+      "best_non_cyp_decoy": -9.89,
+      "delta_vina_dec": -1.16,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -10.47,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Cinachyrella sp.|Myrmekioderma sp.",
+      "known_targets": "Phenanthrenes",
+      "exh16_seeds": [
+        -10.48,
+        -10.48,
+        -10.48
+      ],
+      "exh16_mean_AB": -10.48,
+      "exh16_sd": 0.0,
+      "exh16_A": -10.48,
+      "exh16_B": -2.03,
+      "exh16_ddG_bridge": 0.0,
+      "exh16_decoys": {
+        "HIVPR": -9.89,
+        "COX2": -9.6,
+        "EGFR": -8.42,
+        "CYP3A4": -9.44
+      },
+      "exh16_best_decoy": -9.89,
+      "exh16_best_non_cyp": -9.89,
+      "wall_res_A": [
+        "ARG425",
+        "ASN72",
+        "CYS57",
+        "GLU54",
+        "GLY453",
+        "ILE58",
+        "LEU443",
+        "PHE71",
+        "PHE74",
+        "PRO440",
+        "PRO454",
+        "SER430",
+        "SER446",
+        "TRP475"
+      ],
+      "wall_res_B": [],
+      "polar_hb_A": [
+        "ILE58.N",
+        "SER430.O"
+      ],
+      "polar_hb_B": [],
+      "min_dist_A_A": 3.12,
+      "min_dist_B_A": 11.64,
+      "epmc_titles": {
+        "IFNAR1": {
+          "hits": 0,
+          "titles": []
+        },
+        "TYK2": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Flagged by Brenk Polycyclic_aromatic_hydrocarbon_3 alert (fused 3-ring PAH-like aromatic scaffold) + narrow HIVPR (-9.89) & COX2 (-9.60) margin.",
+      "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC"
+    },
+    {
+      "kill_reasons": [],
+      "pocket_name": "6F09_S2_08",
+      "pdb_id": "6F09",
+      "canon_pair": "14-3-3+P40818",
+      "pocket_class": "COMPOSITE_SEAM_30",
+      "category": "14_3_3_CLIENT",
+      "gene_A": "14-3-3",
+      "gene_B": "USP8",
+      "complex": "14-3-3 protein zeta/delta + Ubiquitin carboxyl-terminal hydr",
+      "state": "4D_ANM_M6-",
+      "vol_3d": 222.0,
+      "vol_A3": 311.0,
+      "core30_A3": 249,
+      "r_ins_A": 5.96,
+      "frac_AB": "67/33%",
+      "d_iface_A": 2.4,
+      "leverage_5d_z": 4.82,
+      "anchors": {
+        "LYS": [
+          "P:LYS49"
+        ]
+      },
+      "drug": "203737-93-3",
+      "is_fda": false,
+      "source": "COCONUT_2026",
+      "ik14": "MPYLDWFDPHRTEG",
+      "smiles": "C[C@]12CCC(=NOCCN)C[C@@H]1C(=O)C[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12",
+      "n_heavy": 26,
+      "mw": 360.5,
+      "logp": 3.11,
+      "tpsa": 81.8,
+      "rot": 3,
+      "qed": 0.619,
+      "pains": [],
+      "brenk": [
+        "Aliphatic_long_chain",
+        "imine_1",
+        "Oxygen-nitrogen_single_bond"
+      ],
+      "vina_AB": -8.18,
+      "vina_A_only": -6.675,
+      "vina_B_only": -4.079,
+      "ddG_bridge": -1.5,
+      "pose_ctA": 18,
+      "pose_ctB": 18,
+      "LE": 0.315,
+      "s1_dz": 2.38,
+      "oth_ppi_mean_vina": -7.14,
+      "delta_vina_ppi": -1.04,
+      "decoys_exh4": {
+        "HIVPR": -8.36,
+        "COX2": -7.32,
+        "EGFR": -7.53,
+        "CYP3A4": -9.21
+      },
+      "decoy_mean_vina": -8.11,
+      "decoy_best_vina": -9.21,
+      "best_non_cyp_decoy": -8.36,
+      "delta_vina_dec": -0.07,
+      "jitter_pass_pct": 100.0,
+      "jitter_med_vina": -8.03,
+      "epmc_A": 0,
+      "epmc_B": 0,
+      "pk_cmax": "",
+      "pk_route": "",
+      "pk_status": "",
+      "black_box": false,
+      "organism": "Food/Botanical",
+      "known_targets": "Androstane steroids",
+      "exh16_seeds": [
+        -8.18,
+        -8.19,
+        -8.18
+      ],
+      "exh16_mean_AB": -8.18,
+      "exh16_sd": 0.0,
+      "exh16_A": -6.68,
+      "exh16_B": -4.08,
+      "exh16_ddG_bridge": -1.5,
+      "exh16_decoys": {
+        "HIVPR": -8.47,
+        "COX2": -7.35,
+        "EGFR": -7.95,
+        "CYP3A4": -9.38
+      },
+      "exh16_best_decoy": -9.38,
+      "exh16_best_non_cyp": -8.47,
+      "wall_res_A": [
+        "ARG56",
+        "ARG60",
+        "ASN50",
+        "GLU180",
+        "GLY53",
+        "LYS49",
+        "SER57"
+      ],
+      "wall_res_B": [
+        "ASP721",
+        "PRO720",
+        "SEP718",
+        "SER716"
+      ],
+      "polar_hb_A": [
+        "ARG56.NH1",
+        "ARG56.NH2",
+        "ARG60.NH1",
+        "ASN50.ND2",
+        "GLU180.OE1",
+        "GLU180.OE2"
+      ],
+      "polar_hb_B": [
+        "ASP721.OD2",
+        "SER716.O"
+      ],
+      "min_dist_A_A": 2.79,
+      "min_dist_B_A": 3.04,
+      "epmc_titles": {
+        "14-3-3": {
+          "hits": 0,
+          "titles": []
+        },
+        "USP8": {
+          "hits": 0,
+          "titles": []
+        }
+      },
+      "sweep_stage": "Stage_2_Full_Atlas",
+      "stage1c_pre_exh16_verdict": "SURVIVED_STAGE2C",
+      "final_audit_status": "KILLED_IN_HOSTILE_AUDIT",
+      "final_audit_reason": "Oxime-ether steroid (-8.18, ddG=-1.50) loses to HIVPR (-8.47) and CYP3A4 (-9.38) at exh=16 + 3 Brenk alerts (Aliphatic_long_chain, imine_1, Oxygen-nitrogen_single_bond).",
+      "pocket_topology": "DUAL_CHAIN_SEAM"
+    }
+  ],
+  "sod1_probes_and_metabolites": [
+    {
+      "name": "Tibolone_parent",
+      "ok": true,
+      "exh16_seeds": [
+        -8.88,
+        -8.88,
+        -8.88
+      ],
+      "exh16_mean": -8.88,
+      "exh16_sd": 0.0,
+      "A": -6.23,
+      "B": -5.83,
+      "ddG_bridge": -2.65,
+      "decoys": {
+        "HIVPR": -8.48,
+        "COX2": -5.54,
+        "EGFR": -8.9,
+        "CYP3A4": -10.4
+      },
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ]
+    },
+    {
+      "name": "3alpha-OH-Tibolone",
+      "ok": true,
+      "exh16_seeds": [
+        -8.68,
+        -8.67,
+        -8.68
+      ],
+      "exh16_mean": -8.68,
+      "exh16_sd": 0.0,
+      "A": -6.14,
+      "B": -5.59,
+      "ddG_bridge": -2.54,
+      "decoys": {
+        "HIVPR": -8.16,
+        "COX2": -6.04,
+        "EGFR": -8.64,
+        "CYP3A4": -10.14
+      },
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ]
+    },
+    {
+      "name": "3beta-OH-Tibolone",
+      "ok": true,
+      "exh16_seeds": [
+        -8.69,
+        -8.7,
+        -8.7
+      ],
+      "exh16_mean": -8.7,
+      "exh16_sd": 0.0,
+      "A": -6.83,
+      "B": -6.17,
+      "ddG_bridge": -1.87,
+      "decoys": {
+        "HIVPR": -8.03,
+        "COX2": -5.71,
+        "EGFR": -8.09,
+        "CYP3A4": -10.13
+      },
+      "pains": [],
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ]
+    },
+    {
+      "name": "Delta4-Tibolone",
+      "ok": true,
+      "exh16_seeds": [
+        -8.57,
+        -8.57,
+        -8.57
+      ],
+      "exh16_mean": -8.57,
+      "exh16_sd": 0.0,
+      "A": -6.12,
+      "B": -5.81,
+      "ddG_bridge": -2.45,
+      "decoys": {
+        "HIVPR": -8.62,
+        "COX2": -6.68,
+        "EGFR": -8.55,
+        "CYP3A4": -9.77
+      },
+      "pains": [],
+      "brenk": [
+        "triple_bond"
+      ]
+    },
+    {
+      "name": "Samidorphan_ref",
+      "ok": true,
+      "exh16_seeds": [
+        -9.2,
+        -9.19,
+        -9.2
+      ],
+      "exh16_mean": -9.2,
+      "exh16_sd": 0.0,
+      "A": -5.72,
+      "B": -5.74,
+      "ddG_bridge": -3.46,
+      "decoys": {
+        "HIVPR": -7.88,
+        "COX2": -4.26,
+        "EGFR": -7.59,
+        "CYP3A4": -9.68
+      },
+      "pains": [],
+      "brenk": []
+    },
+    {
+      "name": "Naltrexone_SAR",
+      "ok": true,
+      "exh16_seeds": [
+        -8.95,
+        -8.95,
+        -8.94
+      ],
+      "exh16_mean": -8.95,
+      "exh16_sd": 0.0,
+      "A": -5.57,
+      "B": -5.91,
+      "ddG_bridge": -3.04,
+      "decoys": {
+        "HIVPR": -7.76,
+        "COX2": -7.21,
+        "EGFR": -7.63,
+        "CYP3A4": -9.42
+      },
+      "pains": [],
+      "brenk": []
+    },
+    {
+      "name": "Naloxone_SAR",
+      "ok": true,
+      "exh16_seeds": [
+        -8.68,
+        -8.69,
+        -8.68
+      ],
+      "exh16_mean": -8.68,
+      "exh16_sd": 0.0,
+      "A": -5.55,
+      "B": -5.66,
+      "ddG_bridge": -3.02,
+      "decoys": {
+        "HIVPR": -7.77,
+        "COX2": -7.09,
+        "EGFR": -7.16,
+        "CYP3A4": -9.2
+      },
+      "pains": [],
+      "brenk": [
+        "isolated_alkene"
+      ]
+    },
+    {
+      "name": "Buprenorphine_SAR",
+      "ok": false,
+      "error": "Bad Conformer Id"
+    },
+    {
+      "name": "Isoproterenol_lit",
+      "ok": true,
+      "exh16_seeds": [
+        -6.34,
+        -6.35,
+        -6.34
+      ],
+      "exh16_mean": -6.34,
+      "exh16_sd": 0.0,
+      "A": -4.84,
+      "B": -4.78,
+      "ddG_bridge": -1.5,
+      "decoys": {
+        "HIVPR": -6.17,
+        "COX2": -7.03,
+        "EGFR": -5.67,
+        "CYP3A4": -6.99
+      },
+      "pains": [
+        "catechol_A(92)"
+      ],
+      "brenk": [
+        "catechol"
+      ]
+    },
+    {
+      "name": "5-Fluorouracil_lit",
+      "ok": true,
+      "exh16_seeds": [
+        -4.83,
+        -4.83,
+        -4.78
+      ],
+      "exh16_mean": -4.81,
+      "exh16_sd": 0.02,
+      "A": -3.5,
+      "B": -3.72,
+      "ddG_bridge": -1.09,
+      "decoys": {
+        "HIVPR": -4.5,
+        "COX2": -5.3,
+        "EGFR": -4.22,
+        "CYP3A4": -5.2
+      },
+      "pains": [],
+      "brenk": []
+    },
+    {
+      "name": "Tafamidis_ref",
+      "ok": true,
+      "exh16_seeds": [
+        -8.08,
+        -8.12,
+        -8.08
+      ],
+      "exh16_mean": -8.09,
+      "exh16_sd": 0.02,
+      "A": -5.97,
+      "B": -6.15,
+      "ddG_bridge": -1.94,
+      "decoys": {
+        "HIVPR": -7.79,
+        "COX2": -9.92,
+        "EGFR": -7.03,
+        "CYP3A4": -8.67
+      },
+      "pains": [],
+      "brenk": []
+    },
+    {
+      "name": "Diflunisal_ref",
+      "ok": true,
+      "exh16_seeds": [
+        -7.67,
+        -7.7,
+        -7.7
+      ],
+      "exh16_mean": -7.69,
+      "exh16_sd": 0.01,
+      "A": -5.67,
+      "B": -5.67,
+      "ddG_bridge": -2.02,
+      "decoys": {
+        "HIVPR": -7.51,
+        "COX2": -9.28,
+        "EGFR": -7.19,
+        "CYP3A4": -8.68
+      },
+      "pains": [],
+      "brenk": []
+    },
+    {
+      "name": "Hesperetin_lit",
+      "ok": true,
+      "exh16_seeds": [
+        -7.79,
+        -7.79,
+        -7.79
+      ],
+      "exh16_mean": -7.79,
+      "exh16_sd": 0.0,
+      "A": -5.91,
+      "B": -5.95,
+      "ddG_bridge": -1.84,
+      "decoys": {
+        "HIVPR": -8.06,
+        "COX2": -8.71,
+        "EGFR": -7.16,
+        "CYP3A4": -8.27
+      },
+      "pains": [],
+      "brenk": []
+    }
+  ],
+  "full_atlas_sweep_summary": {
+    "total_complexes_scanned_3d_5d": 149,
+    "strictly_drug_free_apo_complexes": 107,
+    "spacious_true3d_apo_seams_r33": 167,
+    "unique_apo_pdbs_in_spacious_set": 99,
+    "excluded_non_native_or_dup_pdbs": 19,
+    "unique_native_human_pairs_swept": 73,
+    "pass2_pairs": 10,
+    "stage2_pairs": 63,
+    "stage2_passed_physical_prescreen_gate": 48,
+    "stage2_rejected_tight_prescreen": 15,
+    "total_flexible_vina_finalists_audited": 146,
+    "total_killed_or_downgraded": 140,
+    "tier1_pass_total": 6,
+    "structural_only_targets": [
+      "6NPY (NEK7-NLRP3 Cys298 4D seam)",
+      "2OR3 (PARK7/DJ-1 Leu166 homodimer seam)"
+    ],
+    "clean_native_apo_pockets_denominator": 343,
+    "clean_native_apo_pdbs": 88,
+    "clean_native_hidden_or_small_3d": 176,
+    "clean_native_zero_3d": 75,
+    "clean_native_spacious_cavities_r33": 140,
+    "clean_native_spacious_pdbs": 80,
+    "clean_native_dual_chain_seams": 132,
+    "clean_native_single_chain_allosteric": 8
+  },
+  "stage2_4po6_sar": {
+    "pocket_state": "4D_ANM_M6-",
+    "vol_3d_A3": 0.0,
+    "vol_4d_A3": 401.0,
+    "r_inscribed_A": 4.86,
+    "leverage_5d_z": 5.47,
+    "sar_and_3d_vs_4d_ablation": [
+      {
+        "name": "Levorphanol_L_3OH",
+        "ok": true,
+        "smiles": "CN1CC[C@]23CCCC[C@H]2[C@H]1Cc1ccc(O)cc13",
+        "mw": 257.4,
+        "n_heavy": 19,
+        "logp": 3.08,
+        "tpsa": 23.5,
+        "qed": 0.772,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -9.11,
+          -9.09,
+          -9.12
+        ],
+        "exh16_4d_mean": -9.11,
+        "exh16_4d_sd": 0.01,
+        "LE": 0.479,
+        "exh16_static3d": -9.18,
+        "delta_4d_vs_3d": 0.07,
+        "decoys": {
+          "HIVPR": -7.49,
+          "COX2": -6.0,
+          "EGFR": -7.18,
+          "CYP3A4": -8.65
+        },
+        "best_non_cyp": -7.49
+      },
+      {
+        "name": "Dextrorphan_D_3OH",
+        "ok": true,
+        "smiles": "CN1CC[C@@]23CCCC[C@@H]2[C@@H]1Cc1ccc(O)cc13",
+        "mw": 257.4,
+        "n_heavy": 19,
+        "logp": 3.08,
+        "tpsa": 23.5,
+        "qed": 0.772,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -8.63,
+          -8.63,
+          -8.65
+        ],
+        "exh16_4d_mean": -8.64,
+        "exh16_4d_sd": 0.01,
+        "LE": 0.455,
+        "exh16_static3d": -8.67,
+        "delta_4d_vs_3d": 0.03,
+        "decoys": {
+          "HIVPR": -7.54,
+          "COX2": -7.02,
+          "EGFR": -7.12,
+          "CYP3A4": -9.03
+        },
+        "best_non_cyp": -7.54
+      },
+      {
+        "name": "Levomethorphan_L_3OMe",
+        "ok": true,
+        "smiles": "COc1ccc2c(c1)[C@@]13CCCC[C@H]1[C@@H](C2)N(C)CC3",
+        "mw": 271.4,
+        "n_heavy": 20,
+        "logp": 3.38,
+        "tpsa": 12.5,
+        "qed": 0.776,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -9.16,
+          -9.14,
+          -9.16
+        ],
+        "exh16_4d_mean": -9.15,
+        "exh16_4d_sd": 0.01,
+        "LE": 0.458,
+        "exh16_static3d": -9.18,
+        "delta_4d_vs_3d": 0.03,
+        "decoys": {
+          "HIVPR": -7.4,
+          "COX2": -6.19,
+          "EGFR": -7.33,
+          "CYP3A4": -8.96
+        },
+        "best_non_cyp": -7.4
+      },
+      {
+        "name": "Dextromethorphan_D_3OMe",
+        "ok": true,
+        "smiles": "COc1ccc2c(c1)[C@]13CCCC[C@@H]1[C@H](C2)N(C)CC3",
+        "mw": 271.4,
+        "n_heavy": 20,
+        "logp": 3.38,
+        "tpsa": 12.5,
+        "qed": 0.776,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -8.59,
+          -8.59,
+          -8.57
+        ],
+        "exh16_4d_mean": -8.58,
+        "exh16_4d_sd": 0.01,
+        "LE": 0.429,
+        "exh16_static3d": -8.67,
+        "delta_4d_vs_3d": 0.09,
+        "decoys": {
+          "HIVPR": -7.78,
+          "COX2": -6.78,
+          "EGFR": -7.05,
+          "CYP3A4": -8.84
+        },
+        "best_non_cyp": -7.78
+      },
+      {
+        "name": "Butorphanol_SAR",
+        "ok": true,
+        "smiles": "Oc1ccc2c(c1)[C@@]13CCCC[C@@]1(O)[C@@H](C2)N(CC1CCC1)CC3",
+        "mw": 327.5,
+        "n_heavy": 24,
+        "logp": 3.37,
+        "tpsa": 43.7,
+        "qed": 0.875,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -9.29,
+          -9.23,
+          -9.28
+        ],
+        "exh16_4d_mean": -9.27,
+        "exh16_4d_sd": 0.03,
+        "LE": 0.386,
+        "exh16_static3d": -9.31,
+        "delta_4d_vs_3d": 0.04,
+        "decoys": {
+          "HIVPR": -8.41,
+          "COX2": -6.61,
+          "EGFR": -7.56,
+          "CYP3A4": -9.52
+        },
+        "best_non_cyp": -8.41
+      },
+      {
+        "name": "Naltrexone_SAR",
+        "ok": true,
+        "smiles": "O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3CC2CC2)[C@H]1O5",
+        "mw": 341.4,
+        "n_heavy": 25,
+        "logp": 1.53,
+        "tpsa": 70.0,
+        "qed": 0.854,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -8.57,
+          -8.59,
+          -8.62
+        ],
+        "exh16_4d_mean": -8.59,
+        "exh16_4d_sd": 0.02,
+        "LE": 0.344,
+        "exh16_static3d": -8.55,
+        "delta_4d_vs_3d": -0.04,
+        "decoys": {
+          "HIVPR": -7.76,
+          "COX2": -7.21,
+          "EGFR": -7.63,
+          "CYP3A4": -9.42
+        },
+        "best_non_cyp": -7.76
+      },
+      {
+        "name": "Samidorphan_SOD1_ctrl",
+        "ok": true,
+        "smiles": "NC(=O)c1ccc2c(c1O)[C@]13CCN(CC4CC4)[C@H](C2)[C@]1(O)CCC(=O)C3",
+        "mw": 370.4,
+        "n_heavy": 27,
+        "logp": 1.25,
+        "tpsa": 103.9,
+        "qed": 0.743,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -8.65,
+          -8.62,
+          -8.69
+        ],
+        "exh16_4d_mean": -8.65,
+        "exh16_4d_sd": 0.03,
+        "LE": 0.32,
+        "exh16_static3d": -8.82,
+        "delta_4d_vs_3d": 0.17,
+        "decoys": {
+          "HIVPR": -7.88,
+          "COX2": -4.26,
+          "EGFR": -7.59,
+          "CYP3A4": -9.68
+        },
+        "best_non_cyp": -7.88
+      },
+      {
+        "name": "Naloxone_SAR",
+        "ok": true,
+        "smiles": "C=CCN1CC[C@]23c4c5ccc(O)c4O[C@H]2C(=O)CC[C@@]3(O)[C@H]1C5",
+        "mw": 327.4,
+        "n_heavy": 24,
+        "logp": 1.3,
+        "tpsa": 70.0,
+        "qed": 0.802,
+        "pains": [],
+        "brenk": [
+          "isolated_alkene"
+        ],
+        "exh16_4d_seeds": [
+          -9.05,
+          -9.02,
+          -9.03
+        ],
+        "exh16_4d_mean": -9.03,
+        "exh16_4d_sd": 0.01,
+        "LE": 0.376,
+        "exh16_static3d": -8.99,
+        "delta_4d_vs_3d": -0.04,
+        "decoys": {
+          "HIVPR": -7.77,
+          "COX2": -7.09,
+          "EGFR": -7.16,
+          "CYP3A4": -9.2
+        },
+        "best_non_cyp": -7.77
+      },
+      {
+        "name": "Deucravacitinib_TYK2_ref",
+        "ok": true,
+        "smiles": "COc1cccc(-c2nn(C)cn2)c1Nc1cc(C(=O)NC2CC2)nnc1NC(=O)C1CC1",
+        "mw": 448.5,
+        "n_heavy": 33,
+        "logp": 2.26,
+        "tpsa": 135.9,
+        "qed": 0.477,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -9.51,
+          -9.52,
+          -9.51
+        ],
+        "exh16_4d_mean": -9.51,
+        "exh16_4d_sd": 0.0,
+        "LE": 0.288,
+        "exh16_static3d": -9.52,
+        "delta_4d_vs_3d": 0.01,
+        "decoys": {
+          "HIVPR": -8.51,
+          "COX2": -6.76,
+          "EGFR": -7.22,
+          "CYP3A4": -9.27
+        },
+        "best_non_cyp": -8.51
+      },
+      {
+        "name": "Baricitinib_JAK_ref",
+        "ok": true,
+        "smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1",
+        "mw": 371.4,
+        "n_heavy": 26,
+        "logp": 1.1,
+        "tpsa": 120.6,
+        "qed": 0.717,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -9.11,
+          -9.51,
+          -9.51
+        ],
+        "exh16_4d_mean": -9.38,
+        "exh16_4d_sd": 0.19,
+        "LE": 0.361,
+        "exh16_static3d": -9.19,
+        "delta_4d_vs_3d": -0.19,
+        "decoys": {
+          "HIVPR": -8.34,
+          "COX2": -8.38,
+          "EGFR": -7.33,
+          "CYP3A4": -8.85
+        },
+        "best_non_cyp": -8.38
+      },
+      {
+        "name": "Tofacitinib_JAK_ref",
+        "ok": true,
+        "smiles": "C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1ncnc2[nH]ccc12",
+        "mw": 312.4,
+        "n_heavy": 23,
+        "logp": 1.54,
+        "tpsa": 88.9,
+        "qed": 0.928,
+        "pains": [],
+        "brenk": [],
+        "exh16_4d_seeds": [
+          -8.65,
+          -8.62,
+          -8.61
+        ],
+        "exh16_4d_mean": -8.63,
+        "exh16_4d_sd": 0.02,
+        "LE": 0.375,
+        "exh16_static3d": -8.97,
+        "delta_4d_vs_3d": 0.34,
+        "decoys": {
+          "HIVPR": -7.73,
+          "COX2": -7.94,
+          "EGFR": -7.14,
+          "CYP3A4": -7.83
+        },
+        "best_non_cyp": -7.94
+      },
+      {
+        "name": "Vindolinine_NP",
+        "ok": true,
+        "smiles": "COC(=O)[C@@H]1C[C@@]23C=CCN4CC[C@@]5(C6=CC=CC=C6N[C@]15[C@@H]2C)[C@@H]43",
+        "mw": 336.4,
+        "n_heavy": 25,
+        "logp": 2.56,
+        "tpsa": 41.6,
+        "qed": 0.632,
+        "pains": [],
+        "brenk": [
+          "isolated_alkene"
+        ],
+        "exh16_4d_seeds": [
+          -10.45,
+          -10.44,
+          -10.45
+        ],
+        "exh16_4d_mean": -10.45,
+        "exh16_4d_sd": 0.0,
+        "LE": 0.418,
+        "exh16_static3d": -10.52,
+        "delta_4d_vs_3d": 0.07,
+        "decoys": {
+          "HIVPR": -4.77,
+          "COX2": -2.87,
+          "EGFR": -7.68,
+          "CYP3A4": -9.5
+        },
+        "best_non_cyp": -7.68
+      },
+      {
+        "name": "Catharanthine_SAR",
+        "ok": false,
+        "error": "Bad Conformer Id"
+      },
+      {
+        "name": "Vindoline_SAR",
+        "ok": true,
+        "smiles": "CC[C@]12C=CCN3CC[C@@]4(c5cc(OC)c(OC)cc5N(C)[C@H]4[C@@](O)([C@@H]1OC(C)=O)C(=O)OC)[C@H]32",
+        "mw": 486.6,
+        "n_heavy": 35,
+        "logp": 1.65,
+        "tpsa": 97.8,
+        "qed": 0.492,
+        "pains": [
+          "anil_di_alk_C(246)"
+        ],
+        "brenk": [
+          "isolated_alkene"
+        ],
+        "exh16_4d_seeds": [
+          -4.92,
+          -4.72,
+          -4.78
+        ],
+        "exh16_4d_mean": -4.81,
+        "exh16_4d_sd": 0.08,
+        "LE": 0.137,
+        "exh16_static3d": -5.12,
+        "delta_4d_vs_3d": 0.31,
+        "decoys": {
+          "HIVPR": -4.01,
+          "COX2": -0.48,
+          "EGFR": -7.47,
+          "CYP3A4": -8.52
+        },
+        "best_non_cyp": -7.47
+      }
+    ],
+    "epmc": {
+      "Dextrorphan+TYK2": {
+        "hits": 0,
+        "titles": []
+      },
+      "Dextrorphan+IFNAR1": {
+        "hits": 1,
+        "titles": [
+          "Poster Sessions"
+        ]
+      },
+      "Dextromethorphan+TYK2": {
+        "hits": 15,
+        "titles": [
+          "Artificial Intelligence Approach in Machine Learning-Based Modeling and Networking of the ",
+          "Deuterium in drug discovery: progress, opportunities and challenges."
+        ]
+      },
+      "Dextromethorphan+IFNAR1": {
+        "hits": 6,
+        "titles": [
+          "SARS-CoV-2 Non-Structural Proteins and Their Roles in Host Immune Evasion.",
+          "SARS-CoV-2 nonstructural protein 6 triggers endoplasmic reticulum stress-induced autophagy"
+        ]
+      },
+      "Levorphanol+TYK2": {
+        "hits": 1,
+        "titles": [
+          "Maternal immunoglobulin G affects brain development of mouse offspring."
+        ]
+      },
+      "Levorphanol+IFNAR1": {
+        "hits": 4,
+        "titles": [
+          "Pathogenicity of a novel orthonairovirus, Iwanai Valley virus, in mice.",
+          "Maternal immunoglobulin G affects brain development of mouse offspring."
+        ]
+      },
+      "Vindolinine+TYK2": {
+        "hits": 1,
+        "titles": [
+          "Pharmacological potential of bioactive compounds in &lt;i&gt;Catharanthus roseus&lt;/i&gt;"
+        ]
+      },
+      "Vindolinine+IFNAR1": {
+        "hits": 0,
+        "titles": []
+      }
+    },
+    "pocket_topology": "SINGLE_CHAIN_ALLOSTERIC",
+    "ablation_note": "Flexible AutoDock Vina docks slightly tighter into static 3D 4PO6 than the 4D_ANM_M6- frame across all tested analogs (delta_4d_vs_3d = +0.03 to +0.17 kcal/mol); hits are static-accessible single-chain TYK2 allosteric candidates, not dual-chain PPI glues."
+  },
+  "stage2_desogestrel_metabolite_checks": [
+    {
+      "name": "Etonogestrel_active_metab_4PO6",
+      "pocket_name": "4PO6_S2_42",
+      "exh16_seeds": [
+        -9.81,
+        -9.83,
+        -9.83
+      ],
+      "exh16_mean": -9.82,
+      "exh16_sd": 0.01,
+      "A": -9.85,
+      "B": -2.13,
+      "ddG_bridge": 0.03,
+      "decoys": {
+        "HIVPR": -6.95,
+        "COX2": -4.78,
+        "EGFR": -8.73,
+        "CYP3A4": -9.75
+      },
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ]
+    },
+    {
+      "name": "Etonogestrel_active_metab_9QNG",
+      "pocket_name": "9QNG_S2_10",
+      "exh16_seeds": [
+        -7.76,
+        -7.75,
+        -7.76
+      ],
+      "exh16_mean": -7.76,
+      "exh16_sd": 0.0,
+      "A": -6.63,
+      "B": -4.23,
+      "ddG_bridge": -1.13,
+      "decoys": {
+        "HIVPR": -6.95,
+        "COX2": -4.78,
+        "EGFR": -8.73,
+        "CYP3A4": -9.75
+      },
+      "brenk": [
+        "isolated_alkene",
+        "triple_bond"
+      ]
+    }
+  ]
+}

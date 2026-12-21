@@ -1,0 +1,1122 @@
+{
+  "description": "Stage 0 blind positive and negative controls: (A) true drug-free apo 4D breathing discovery (zero holo-bias), (B1) 18k drug-like & 1,162 FDA_CLEAN screening + Top-200 flexible Vina, and (B2) post-fix 20-conformer PAH-filtered clinical+NP screening (2,630 unique scaffolds, 24,325 conformers) + clamped Vina.",
+  "track0A_true_apo_breathing": [
+    {
+      "target": "IL2_apo_1M47",
+      "apo_pdb": "1M47",
+      "holo_gt": "1M48(FRG)",
+      "core_voids_killed": 4,
+      "vol_3d_A3": 119.0,
+      "vol_4d_anm_A3": 199.0,
+      "vol_4d_chi1_A3": 230.0,
+      "leverage_5d_z": 6.17,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:MET39(-120deg)",
+        "4D:A:LYS35(+120deg)",
+        "4D:A:PHE42(-120deg)"
+      ]
+    },
+    {
+      "target": "MDM2_apo_1Z1M_m1",
+      "apo_pdb": "1Z1M(m1)",
+      "holo_gt": "4HG7(NUT)",
+      "core_voids_killed": 1,
+      "vol_3d_A3": 168.0,
+      "vol_4d_anm_A3": 233.0,
+      "vol_4d_chi1_A3": 283.0,
+      "leverage_5d_z": 0.93,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:THR49(-120deg)",
+        "4D:A:VAL53(-120deg)",
+        "4D:A:PHE55(+120deg)"
+      ]
+    },
+    {
+      "target": "NEK7_apo_2WQN",
+      "apo_pdb": "2WQN",
+      "holo_gt": "6NPY(iface)",
+      "core_voids_killed": 4,
+      "vol_3d_A3": 0.0,
+      "vol_4d_anm_A3": 286.0,
+      "vol_4d_chi1_A3": 334.0,
+      "leverage_5d_z": 6.08,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:VAL138(-120deg)",
+        "4D:A:GLU135(-120deg)",
+        "4D:A:ARG268(+120deg)"
+      ]
+    },
+    {
+      "target": "14-3-3_apo_1O9D_A+P",
+      "apo_pdb": "1O9D",
+      "holo_gt": "2O98(FSC)",
+      "core_voids_killed": 2,
+      "vol_3d_A3": 474.0,
+      "vol_4d_anm_A3": 474.0,
+      "vol_4d_chi1_A3": 516.0,
+      "leverage_5d_z": 3.09,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:SER52(-120deg)",
+        "4D:A:VAL53(-120deg)",
+        "4D:A:ASN49(-120deg)"
+      ]
+    },
+    {
+      "target": "TTR_apo_1F41_BIO1",
+      "apo_pdb": "1F41",
+      "holo_gt": "3TCT(3MI)",
+      "core_voids_killed": 6,
+      "vol_3d_A3": 379.0,
+      "vol_4d_anm_A3": 468.0,
+      "vol_4d_chi1_A3": 512.0,
+      "leverage_5d_z": 9.04,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:m1:A:GLU54(+120deg)",
+        "4D:m2:A:THR123(+120deg)",
+        "4D:m1:A:LEU17(-120deg)"
+      ]
+    },
+    {
+      "target": "KRAS_apo_4OBE_SwII",
+      "apo_pdb": "4OBE",
+      "holo_gt": "6OIM(MOV)",
+      "core_voids_killed": 5,
+      "vol_3d_A3": 293.0,
+      "vol_4d_anm_A3": 366.0,
+      "vol_4d_chi1_A3": 384.0,
+      "leverage_5d_z": 8.32,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:ILE93(-120deg)",
+        "4D:A:VAL14(+120deg)",
+        "4D:A:HIS95(+120deg)"
+      ]
+    },
+    {
+      "target": "KRAS_RAF_6XI7_BI2852",
+      "apo_pdb": "6XI7",
+      "holo_gt": "6GJ5(F0N)",
+      "core_voids_killed": 5,
+      "vol_3d_A3": 377.0,
+      "vol_4d_anm_A3": 422.0,
+      "vol_4d_chi1_A3": 430.0,
+      "leverage_5d_z": 4.03,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:A:VAL9(-120deg)",
+        "4D:A:ILE100(-120deg)"
+      ]
+    },
+    {
+      "target": "PD1_PDL1_4ZQK_vs_BMS",
+      "apo_pdb": "4ZQK",
+      "holo_gt": "5J89(6GX)",
+      "core_voids_killed": 4,
+      "vol_3d_A3": 242.0,
+      "vol_4d_anm_A3": 382.0,
+      "vol_4d_chi1_A3": 401.0,
+      "leverage_5d_z": 3.06,
+      "status": "PASS>=220",
+      "chi1_flips": [
+        "4D:B:GLU84(+120deg)",
+        "4D:B:SER93(-120deg)",
+        "4D:A:THR20(+120deg)"
+      ]
+    },
+    {
+      "target": "PDL1_apo_5C3T_vs_BMS",
+      "apo_pdb": "5C3T",
+      "holo_gt": "5J89(6GX)",
+      "core_voids_killed": 3,
+      "vol_3d_A3": 105.0,
+      "vol_4d_anm_A3": 164.0,
+      "vol_4d_chi1_A3": 164.0,
+      "leverage_5d_z": 5.21,
+      "status": "OPEN<220",
+      "chi1_flips": []
+    }
+  ],
+  "track0B_pass1_18k_druglike_and_1162_fda_clean": {
+    "stage1_full_audit": {
+      "DRUGLIKE_CLEAN": {
+        "n_unique": 17976,
+        "pockets": {
+          "5FQD_CRBN_CK1a": {
+            "auroc_z": 0.9705,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.9623,
+            "ef1_dz": 0.0,
+            "null_mw": 0.6556,
+            "null_nh": 0.6215,
+            "null_wrong_cplx": 0.5162,
+            "controls": {
+              "Lenalidomide": {
+                "rk_z": 642,
+                "rk_dz": 952,
+                "z": 1.4,
+                "dz": 0.8
+              },
+              "Pomalidomide": {
+                "rk_z": 639,
+                "rk_dz": 576,
+                "z": 1.4,
+                "dz": 0.93
+              },
+              "Thalidomide": {
+                "rk_z": 313,
+                "rk_dz": 511,
+                "z": 1.68,
+                "dz": 0.96
+              }
+            }
+          },
+          "6Q0R_DCAF15_RBM39": {
+            "auroc_z": 0.3501,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.3324,
+            "ef1_dz": 0.0,
+            "null_mw": 0.8532,
+            "null_nh": 0.5529,
+            "null_wrong_cplx": 0.4197,
+            "controls": {
+              "Indisulam": {
+                "rk_z": 15650,
+                "rk_dz": 15573,
+                "z": -1.4,
+                "dz": -1.65
+              },
+              "Tasisulam": {
+                "rk_z": 7714,
+                "rk_dz": 8428,
+                "z": 0.2,
+                "dz": -0.27
+              }
+            }
+          },
+          "6UD7_DCAF15_RBM39": {
+            "auroc_z": 0.2845,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.27,
+            "ef1_dz": 0.0,
+            "null_mw": 0.8532,
+            "null_nh": 0.5529,
+            "null_wrong_cplx": 0.4197,
+            "controls": {
+              "Indisulam": {
+                "rk_z": 14010,
+                "rk_dz": 13793,
+                "z": -0.88,
+                "dz": -1.13
+              },
+              "Tasisulam": {
+                "rk_z": 11713,
+                "rk_dz": 12453,
+                "z": -0.4,
+                "dz": -0.86
+              }
+            }
+          },
+          "3TCT_TTR_Dimer": {
+            "auroc_z": 0.9419,
+            "ef1_z": 33.29,
+            "auroc_dz": 0.7673,
+            "ef1_dz": 0.0,
+            "null_mw": 0.5728,
+            "null_nh": 0.6019,
+            "null_wrong_cplx": 0.4604,
+            "controls": {
+              "Tafamidis": {
+                "rk_z": 127,
+                "rk_dz": 2040,
+                "z": 2.18,
+                "dz": 0.5
+              },
+              "Acoramidis": {
+                "rk_z": 2063,
+                "rk_dz": 1884,
+                "z": 1.02,
+                "dz": 0.53
+              },
+              "Diflunisal": {
+                "rk_z": 949,
+                "rk_dz": 8629,
+                "z": 1.32,
+                "dz": -0.32
+              }
+            }
+          },
+          "4O2B_Tubulin_AB": {
+            "auroc_z": 0.4719,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.455,
+            "ef1_dz": 0.0,
+            "null_mw": 0.5027,
+            "null_nh": 0.5173,
+            "null_wrong_cplx": 0.5211,
+            "controls": {
+              "Mebendazole": {
+                "rk_z": 6526,
+                "rk_dz": 8843,
+                "z": 0.33,
+                "dz": -0.34
+              },
+              "Nocodazole": {
+                "rk_z": 12461,
+                "rk_dz": 10753,
+                "z": -0.54,
+                "dz": -0.58
+              }
+            }
+          }
+        }
+      },
+      "FDA_CLEAN": {
+        "n_unique": 1162,
+        "pockets": {
+          "5FQD_CRBN_CK1a": {
+            "auroc_z": 0.9203,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.9882,
+            "ef1_dz": 32.28,
+            "null_mw": 0.7596,
+            "null_nh": 0.7161,
+            "null_wrong_cplx": 0.4627,
+            "controls": {
+              "Lenalidomide": {
+                "rk_z": 122,
+                "rk_dz": 21,
+                "z": 1.1,
+                "dz": 1.08
+              },
+              "Pomalidomide": {
+                "rk_z": 139,
+                "rk_dz": 22,
+                "z": 1.05,
+                "dz": 1.05
+              },
+              "Thalidomide": {
+                "rk_z": 22,
+                "rk_dz": 4,
+                "z": 1.6,
+                "dz": 1.52
+              }
+            }
+          },
+          "3TCT_TTR_Dimer": {
+            "auroc_z": 0.7903,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.8315,
+            "ef1_dz": 0.0,
+            "null_mw": 0.6813,
+            "null_nh": 0.69,
+            "null_wrong_cplx": 0.4688,
+            "controls": {
+              "Tafamidis": {
+                "rk_z": 107,
+                "rk_dz": 90,
+                "z": 1.27,
+                "dz": 0.64
+              },
+              "Acoramidis": {
+                "rk_z": 378,
+                "rk_dz": 146,
+                "z": 0.54,
+                "dz": 0.49
+              },
+              "Diflunisal": {
+                "rk_z": 250,
+                "rk_dz": 356,
+                "z": 0.81,
+                "dz": 0.06
+              }
+            }
+          },
+          "4O2B_Tubulin_AB": {
+            "auroc_z": 0.2308,
+            "ef1_z": 0.0,
+            "auroc_dz": 0.2705,
+            "ef1_dz": 0.0,
+            "null_mw": 0.6374,
+            "null_nh": 0.5711,
+            "null_wrong_cplx": 0.4884,
+            "controls": {
+              "Mebendazole": {
+                "rk_z": 894,
+                "rk_dz": 848,
+                "z": -0.72,
+                "dz": -0.88
+              }
+            }
+          }
+        }
+      }
+    },
+    "stage2_top200_vina": [
+      {
+        "pocket": "5FQD_CRBN_CK1a",
+        "universe": "FDA_CLEAN",
+        "n_universe": 1162,
+        "s1_rank_mode": "clamped_dZ",
+        "vina_time_s": 153.9,
+        "top200_med_vina": -3.03,
+        "top200_best_vina": -10.66,
+        "controls": {
+          "Lenalidomide": {
+            "survived_s1_top200": true,
+            "s1_rank": 21,
+            "s1_total": 1162,
+            "s1_z": 1.1,
+            "s1_dz": 1.08,
+            "vina_kcal": -9.478,
+            "LE": 0.499,
+            "vina_z": 0.47,
+            "stage2_rk_vina": 11,
+            "stage2_rk_LE": 21,
+            "stage2_rk_vina_z": 59,
+            "stage2_rk_final": 54,
+            "pose_dcen_symRMSD": [
+              0.65,
+              0.69
+            ]
+          },
+          "Pomalidomide": {
+            "survived_s1_top200": true,
+            "s1_rank": 22,
+            "s1_total": 1162,
+            "s1_z": 1.05,
+            "s1_dz": 1.05,
+            "vina_kcal": -9.188,
+            "LE": 0.459,
+            "vina_z": 0.61,
+            "stage2_rk_vina": 17,
+            "stage2_rk_LE": 28,
+            "stage2_rk_vina_z": 49,
+            "stage2_rk_final": 37,
+            "pose_dcen_symRMSD": [
+              0.76,
+              0.83
+            ]
+          },
+          "Thalidomide": {
+            "survived_s1_top200": true,
+            "s1_rank": 4,
+            "s1_total": 1162,
+            "s1_z": 1.6,
+            "s1_dz": 1.52,
+            "vina_kcal": -9.58,
+            "LE": 0.504,
+            "vina_z": 0.49,
+            "stage2_rk_vina": 9,
+            "stage2_rk_LE": 20,
+            "stage2_rk_vina_z": 58,
+            "stage2_rk_final": 35,
+            "pose_dcen_symRMSD": [
+              0.22,
+              0.48
+            ]
+          }
+        },
+        "top5_by_vina": [
+          {
+            "name": "Leflunomide",
+            "vina": -10.664,
+            "LE": 0.561,
+            "vz": 0.68,
+            "is_ctrl": false
+          },
+          {
+            "name": "Triamterene",
+            "vina": -10.552,
+            "LE": 0.555,
+            "vz": 0.66,
+            "is_ctrl": false
+          },
+          {
+            "name": "Tizoxanide",
+            "vina": -10.196,
+            "LE": 0.566,
+            "vz": 0.41,
+            "is_ctrl": false
+          },
+          {
+            "name": "Phenprocoumon",
+            "vina": -9.893,
+            "LE": 0.471,
+            "vz": 0.93,
+            "is_ctrl": false
+          },
+          {
+            "name": "Ciclopirox",
+            "vina": -9.846,
+            "LE": 0.656,
+            "vz": -0.23,
+            "is_ctrl": false
+          }
+        ],
+        "top5_by_final": [
+          {
+            "name": "Abemaciclib",
+            "vina": 0.412,
+            "LE": -0.011,
+            "fin": 2.35,
+            "is_ctrl": false
+          },
+          {
+            "name": "Brexpiprazole",
+            "vina": -5.166,
+            "LE": 0.167,
+            "fin": 2.315,
+            "is_ctrl": false
+          },
+          {
+            "name": "Cefamandole",
+            "vina": -3.459,
+            "LE": 0.112,
+            "fin": 2.153,
+            "is_ctrl": false
+          },
+          {
+            "name": "M Momelotinib",
+            "vina": -3.031,
+            "LE": 0.095,
+            "fin": 2.105,
+            "is_ctrl": false
+          },
+          {
+            "name": "Capivasertib",
+            "vina": -5.388,
+            "LE": 0.18,
+            "fin": 2.036,
+            "is_ctrl": false
+          }
+        ]
+      },
+      {
+        "pocket": "3TCT_TTR_Dimer",
+        "universe": "DRUGLIKE_CLEAN",
+        "n_universe": 17976,
+        "s1_rank_mode": "z_size",
+        "vina_time_s": 74.8,
+        "top200_med_vina": -6.75,
+        "top200_best_vina": -9.42,
+        "controls": {
+          "Tafamidis": {
+            "survived_s1_top200": true,
+            "s1_rank": 127,
+            "s1_total": 17976,
+            "s1_z": 2.18,
+            "s1_dz": 0.5,
+            "vina_kcal": -8.512,
+            "LE": 0.426,
+            "vina_z": 1.44,
+            "stage2_rk_vina": 9,
+            "stage2_rk_LE": 53,
+            "stage2_rk_vina_z": 8,
+            "stage2_rk_final": 11,
+            "pose_dcen_symRMSD": [
+              0.23,
+              1.03
+            ]
+          },
+          "Acoramidis": {
+            "survived_s1_top200": false,
+            "s1_rank": 2063,
+            "s1_total": 17976,
+            "s1_z": 1.02,
+            "s1_dz": 0.53,
+            "diag_vina_kcal": -8.009,
+            "diag_LE": 0.381,
+            "diag_hyp_rk_vina_of200": 27,
+            "diag_hyp_rk_LE_of200": 97,
+            "diag_pose_dcen_symRMSD": [
+              0.94,
+              1.02
+            ]
+          },
+          "Diflunisal": {
+            "survived_s1_top200": false,
+            "s1_rank": 949,
+            "s1_total": 17976,
+            "s1_z": 1.32,
+            "s1_dz": -0.32,
+            "diag_vina_kcal": -8.109,
+            "diag_LE": 0.451,
+            "diag_hyp_rk_vina_of200": 24,
+            "diag_hyp_rk_LE_of200": 27,
+            "diag_pose_dcen_symRMSD": [
+              2.16,
+              1.32
+            ]
+          }
+        },
+        "top5_by_vina": [
+          {
+            "name": "TRANS-6-(2-PHENYLCYCLOPROPYL)-NAPHTHALENE-2-CARBOXAMIDINE",
+            "vina": -9.423,
+            "LE": 0.428,
+            "vz": 2.06,
+            "is_ctrl": false
+          },
+          {
+            "name": "Buxtamine",
+            "vina": -8.928,
+            "LE": 0.331,
+            "vz": 0.98,
+            "is_ctrl": false
+          },
+          {
+            "name": "2-(2-METHYLPHENYL)-1H-INDOLE-6-CARBOXIMIDAMIDE",
+            "vina": -8.774,
+            "LE": 0.462,
+            "vz": 1.82,
+            "is_ctrl": false
+          },
+          {
+            "name": "Typharin",
+            "vina": -8.763,
+            "LE": 0.438,
+            "vz": 1.68,
+            "is_ctrl": false
+          },
+          {
+            "name": "Clidinium",
+            "vina": -8.732,
+            "LE": 0.336,
+            "vz": 0.91,
+            "is_ctrl": false
+          }
+        ],
+        "top5_by_final": [
+          {
+            "name": "TRANS-6-(2-PHENYLCYCLOPROPYL)-NAPHTHALENE-2-CARBOXAMIDINE",
+            "vina": -9.423,
+            "LE": 0.428,
+            "fin": 2.442,
+            "is_ctrl": false
+          },
+          {
+            "name": "Typharin",
+            "vina": -8.763,
+            "LE": 0.438,
+            "fin": 2.375,
+            "is_ctrl": false
+          },
+          {
+            "name": "2',4'-DICHLORO-4-HYDROXY-1,1'-BIPHENYL-3-CARBOXYLIC ACID",
+            "vina": -8.495,
+            "LE": 0.472,
+            "fin": 2.063,
+            "is_ctrl": false
+          },
+          {
+            "name": "(5R,8S,9R,10R,13S,14S,17S)-17-hydroxy-10,13-dimethyl-1,2,4,5,6,7,8,9,11,12,14,15",
+            "vina": -8.558,
+            "LE": 0.408,
+            "fin": 1.925,
+            "is_ctrl": false
+          },
+          {
+            "name": "Dehydroandrosterone",
+            "vina": -8.662,
+            "LE": 0.412,
+            "fin": 1.925,
+            "is_ctrl": false
+          }
+        ]
+      },
+      {
+        "pocket": "6UD7_DCAF15_RBM39",
+        "universe": "DRUGLIKE_CLEAN",
+        "n_universe": 17976,
+        "s1_rank_mode": "z_size",
+        "vina_time_s": 119.3,
+        "top200_med_vina": -6.76,
+        "top200_best_vina": -10.29,
+        "controls": {
+          "Indisulam": {
+            "survived_s1_top200": false,
+            "s1_rank": 14010,
+            "s1_total": 17976,
+            "s1_z": -0.88,
+            "s1_dz": -1.13,
+            "diag_vina_kcal": -8.887,
+            "diag_LE": 0.37,
+            "diag_hyp_rk_vina_of200": 12,
+            "diag_hyp_rk_LE_of200": 132,
+            "diag_pose_dcen_symRMSD": [
+              1.57,
+              2.27
+            ]
+          },
+          "Tasisulam": {
+            "survived_s1_top200": false,
+            "s1_rank": 11713,
+            "s1_total": 17976,
+            "s1_z": -0.4,
+            "s1_dz": -0.86,
+            "diag_vina_kcal": -8.563,
+            "diag_LE": 0.428,
+            "diag_hyp_rk_vina_of200": 23,
+            "diag_hyp_rk_LE_of200": 91,
+            "diag_pose_dcen_symRMSD": [
+              0.88,
+              0.78
+            ]
+          }
+        },
+        "top5_by_vina": [
+          {
+            "name": "4-Phenyl-1H,3H-naphtho[1,8-cd]pyran-1,3-dione",
+            "vina": -10.285,
+            "LE": 0.49,
+            "vz": 1.89,
+            "is_ctrl": false
+          },
+          {
+            "name": "Nitramidine",
+            "vina": -9.98,
+            "LE": 0.434,
+            "vz": 1.97,
+            "is_ctrl": false
+          },
+          {
+            "name": "1-HYDROXYPYRENE",
+            "vina": -9.885,
+            "LE": 0.581,
+            "vz": 1.29,
+            "is_ctrl": false
+          },
+          {
+            "name": "1,5-dihydropyren-1-ol",
+            "vina": -9.827,
+            "LE": 0.578,
+            "vz": 1.27,
+            "is_ctrl": false
+          },
+          {
+            "name": "Dehydrojuncuenin A",
+            "vina": -9.311,
+            "LE": 0.49,
+            "vz": 1.27,
+            "is_ctrl": false
+          }
+        ],
+        "top5_by_final": [
+          {
+            "name": "4-Phenyl-1H,3H-naphtho[1,8-cd]pyran-1,3-dione",
+            "vina": -10.285,
+            "LE": 0.49,
+            "fin": 2.155,
+            "is_ctrl": false
+          },
+          {
+            "name": "Nitramidine",
+            "vina": -9.98,
+            "LE": 0.434,
+            "fin": 2.091,
+            "is_ctrl": false
+          },
+          {
+            "name": "(2'R,16S,17S)-2'-methylspiro[15,16-dihydrocyclopenta[a]phenanthrene-17,1'-cyclop",
+            "vina": -9.194,
+            "LE": 0.418,
+            "fin": 1.912,
+            "is_ctrl": false
+          },
+          {
+            "name": "Hypoxylonol C",
+            "vina": -8.399,
+            "LE": 0.336,
+            "fin": 1.828,
+            "is_ctrl": false
+          },
+          {
+            "name": "1,5-dihydropyren-1-ol",
+            "vina": -9.827,
+            "LE": 0.578,
+            "fin": 1.795,
+            "is_ctrl": false
+          }
+        ]
+      }
+    ],
+    "cross_complex_vina_matrix": {
+      "5FQD_CRBN_CK1a": {
+        "Lenalidomide": -9.435,
+        "Thalidomide": -9.58,
+        "Tafamidis": -8.574,
+        "Diflunisal": -10.205,
+        "Indisulam": -2.641,
+        "Tasisulam": -5.864
+      },
+      "3TCT_TTR_Dimer": {
+        "Lenalidomide": -7.328,
+        "Thalidomide": -8.428,
+        "Tafamidis": -8.349,
+        "Diflunisal": -8.409,
+        "Indisulam": -7.892,
+        "Tasisulam": -7.025
+      },
+      "6UD7_DCAF15_RBM39": {
+        "Lenalidomide": -8.317,
+        "Thalidomide": -6.727,
+        "Tafamidis": -7.154,
+        "Diflunisal": -8.373,
+        "Indisulam": -8.887,
+        "Tasisulam": -8.563
+      }
+    }
+  },
+  "track0B_pass2_20conf_pah_filtered_2630": {
+    "n_mols": 2630,
+    "n_confs": 24325,
+    "pockets": [
+      {
+        "pocket": "5FQD_CRBN_CK1a",
+        "auroc_z": 0.8845,
+        "auroc_dz": 0.9636,
+        "auroc_s1": 0.9338,
+        "ef1_s1": 0.0,
+        "null_mw": 0.6744,
+        "null_nh": 0.6158,
+        "null_wrong_cplx": 0.3137,
+        "s1_ranks": {
+          "Lenalidomide": 153,
+          "Pomalidomide": 343,
+          "Thalidomide": 32
+        },
+        "stage2": {
+          "time_s": 112.7,
+          "controls": {
+            "Lenalidomide": {
+              "in_top200": true,
+              "s1_rk": 153,
+              "vina": -9.435,
+              "LE": 0.497,
+              "rk_vina": 29,
+              "rk_final": 30,
+              "rmsd": [
+                1.04,
+                0.95
+              ]
+            },
+            "Pomalidomide": {
+              "in_top200": false,
+              "s1_rk": 343,
+              "diag_vina": -9.188,
+              "hyp_rk_vina": 39,
+              "rmsd": [
+                0.76,
+                0.83
+              ]
+            },
+            "Thalidomide": {
+              "in_top200": true,
+              "s1_rk": 32,
+              "vina": -9.58,
+              "LE": 0.504,
+              "rk_vina": 24,
+              "rk_final": 22,
+              "rmsd": [
+                0.22,
+                0.48
+              ]
+            }
+          },
+          "top5_final": [
+            [
+              "3,5-DIHYDROXYFLAVONE",
+              -11.592,
+              2.732,
+              false
+            ],
+            [
+              "Bendazol",
+              -10.729,
+              2.444,
+              false
+            ],
+            [
+              "1H-2-Benzopyran-1-one,",
+              -10.602,
+              2.024,
+              false
+            ],
+            [
+              "Coniochaeton A",
+              -10.541,
+              1.957,
+              false
+            ],
+            [
+              "chrysin",
+              -10.718,
+              1.943,
+              false
+            ]
+          ]
+        }
+      },
+      {
+        "pocket": "3TCT_TTR_Dimer",
+        "auroc_z": 0.7564,
+        "auroc_dz": 0.7044,
+        "auroc_s1": 0.7349,
+        "ef1_s1": 0.0,
+        "null_mw": 0.5858,
+        "null_nh": 0.5968,
+        "null_wrong_cplx": 0.4818,
+        "s1_ranks": {
+          "Tafamidis": 65,
+          "Acoramidis": 657,
+          "Diflunisal": 1373
+        },
+        "stage2": {
+          "time_s": 224.8,
+          "controls": {
+            "Tafamidis": {
+              "in_top200": true,
+              "s1_rk": 65,
+              "vina": -8.512,
+              "LE": 0.426,
+              "rk_vina": 7,
+              "rk_final": 6,
+              "rmsd": [
+                0.23,
+                1.03
+              ]
+            },
+            "Acoramidis": {
+              "in_top200": false,
+              "s1_rk": 657,
+              "diag_vina": -8.009,
+              "hyp_rk_vina": 33,
+              "rmsd": [
+                0.94,
+                1.02
+              ]
+            },
+            "Diflunisal": {
+              "in_top200": false,
+              "s1_rk": 1373,
+              "diag_vina": -8.109,
+              "hyp_rk_vina": 27,
+              "rmsd": [
+                2.16,
+                1.32
+              ]
+            }
+          },
+          "top5_final": [
+            [
+              "Fisheacid",
+              -9.502,
+              2.946,
+              false
+            ],
+            [
+              "Flavidinin",
+              -8.771,
+              2.702,
+              false
+            ],
+            [
+              "5,7-dihydroxy-3-[4-met",
+              -8.956,
+              2.572,
+              false
+            ],
+            [
+              "[(3aS,5aS,6R,9aS,9bR,1",
+              -8.776,
+              2.512,
+              false
+            ],
+            [
+              "Bicalutamide",
+              -9.033,
+              2.314,
+              false
+            ]
+          ]
+        }
+      },
+      {
+        "pocket": "6UD7_DCAF15_RBM39",
+        "auroc_z": 0.6815,
+        "auroc_dz": 0.2327,
+        "auroc_s1": 0.4053,
+        "ef1_s1": 0.0,
+        "null_mw": 0.8423,
+        "null_nh": 0.5514,
+        "null_wrong_cplx": 0.7606,
+        "s1_ranks": {
+          "Indisulam": 1287,
+          "Tasisulam": 1842
+        },
+        "stage2": {
+          "time_s": 208.7,
+          "controls": {
+            "Indisulam": {
+              "in_top200": false,
+              "s1_rk": 1287,
+              "diag_vina": -8.887,
+              "hyp_rk_vina": 18,
+              "rmsd": [
+                1.57,
+                2.27
+              ]
+            },
+            "Tasisulam": {
+              "in_top200": false,
+              "s1_rk": 1842,
+              "diag_vina": -8.563,
+              "hyp_rk_vina": 27,
+              "rmsd": [
+                0.88,
+                0.78
+              ]
+            }
+          },
+          "top5_final": [
+            [
+              "ASPERXANTHONE",
+              -10.583,
+              3.325,
+              false
+            ],
+            [
+              "4-(4-methyl-1,3-dioxoi",
+              -9.37,
+              2.206,
+              false
+            ],
+            [
+              "Flavidin",
+              -9.315,
+              2.182,
+              false
+            ],
+            [
+              "Fluostatin K",
+              -9.471,
+              2.154,
+              false
+            ],
+            [
+              "Calophyllin B",
+              -9.321,
+              2.121,
+              false
+            ]
+          ]
+        }
+      },
+      {
+        "pocket": "6Q0R_DCAF15_RBM39",
+        "auroc_z": 0.4001,
+        "auroc_dz": 0.1225,
+        "auroc_s1": 0.2154,
+        "ef1_s1": 0.0,
+        "null_mw": 0.8423,
+        "null_nh": 0.5514,
+        "null_wrong_cplx": 0.7606,
+        "s1_ranks": {
+          "Indisulam": 1767,
+          "Tasisulam": 2360
+        },
+        "stage2": {
+          "time_s": 202.8,
+          "controls": {
+            "Indisulam": {
+              "in_top200": false,
+              "s1_rk": 1767,
+              "diag_vina": -8.23,
+              "hyp_rk_vina": 54,
+              "rmsd": [
+                2.0,
+                2.03
+              ]
+            },
+            "Tasisulam": {
+              "in_top200": false,
+              "s1_rk": 2360,
+              "diag_vina": -8.321,
+              "hyp_rk_vina": 46,
+              "rmsd": [
+                0.8,
+                1.56
+              ]
+            }
+          },
+          "top5_final": [
+            [
+              "Shinpterocarpin",
+              -10.265,
+              2.834,
+              false
+            ],
+            [
+              "12-Deoxyascididemin",
+              -9.66,
+              2.442,
+              false
+            ],
+            [
+              "Neorautenol",
+              -9.943,
+              2.439,
+              false
+            ],
+            [
+              "Calophyllin B",
+              -9.431,
+              2.099,
+              false
+            ],
+            [
+              "Flortaucipir",
+              -9.334,
+              2.085,
+              false
+            ]
+          ]
+        }
+      },
+      {
+        "pocket": "4O2B_Tubulin_AB",
+        "auroc_z": 0.519,
+        "auroc_dz": 0.5801,
+        "auroc_s1": 0.5514,
+        "ef1_s1": 0.0,
+        "null_mw": 0.6554,
+        "null_nh": 0.723,
+        "null_wrong_cplx": 0.3295,
+        "s1_ranks": {
+          "Colchicine": 267,
+          "Mebendazole": 2094
+        },
+        "stage2": null
+      },
+      {
+        "pocket": "1R8Q_ARF1_Sec7",
+        "auroc_z": 0.7368,
+        "auroc_dz": 0.7238,
+        "auroc_s1": 0.7372,
+        "ef1_s1": 0.0,
+        "null_mw": 0.5979,
+        "null_nh": 0.5907,
+        "null_wrong_cplx": 0.733,
+        "s1_ranks": {
+          "Brefeldin_A": 692
+        },
+        "stage2": null
+      }
+    ]
+  }
+}
